@@ -35,5 +35,5 @@
     "2026-12-02T18:00": "p1202 (review)",
     "2026-12-03T18:00": "p1203 (review)"
   },
-  "last_run": "2026-11-30T08:41 Run A: no new decisions; p1123 still in review (30 Nov 18:00, ok needed by 12:00); p1202 in review (2 Dec 18:00); created p1203 (social_media_ads, steps, 3 Dec 18:00); backlog empty"
+  "last_run": "2026-11-30T10:41 Run B: no new decisions; p1123 still in review (30 Nov 18:00, ok needed by 12:00); p1202 (2 Dec 18:00) and p1203 (3 Dec 18:00) in review"
 }
