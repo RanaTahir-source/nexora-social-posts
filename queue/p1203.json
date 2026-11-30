@@ -1,0 +1,30 @@
+{
+  "ref": "p1203",
+  "version": 1,
+  "status": "review",
+  "title": "Social media aur ads: kaise shuru karein (3 qadam)",
+  "service": "social_media_ads",
+  "style": "steps",
+  "publish_at": "2026-12-03T18:00:00+05:00",
+  "publish_at_label": "Jumerat 3 Dec, shaam 6 baje (ok Jumerat dopahar 12 baje se pehle chahiye)",
+  "platforms": [
+    "Facebook",
+    "TikTok",
+    "YouTube"
+  ],
+  "caption": "اپنے کاروبار کا سوشل میڈیا کیسے شروع کریں؟ 📱\nپیج بن گیا مگر پوسٹس رُک گئیں؟ اشتہار چلانا مشکل لگتا ہے؟ صرف 3 قدم:\n1️⃣ واٹس ایپ پر اپنا کاروبار اور پیج کا لنک بھیجیں\n2️⃣ بتائیں کیا چاہیے: پیج کی مینجمنٹ، پوسٹس اور ریلز، یا پیڈ ایڈز\n3️⃣ مشورے کے بعد ہماری ٹیم کام شروع کرتی ہے\nہم فالوورز یا سیل کے نمبروں کا وعدہ نہیں کرتے، صاف اور ایماندار کام کرتے ہیں۔\n\nآج ہی واٹس ایپ کریں 👇\n🌐 https://nexoradsa.org\n📲 واٹس ایپ: 0345 0383301\n📧 info@nexoradsa.org\n\n#NexoraDigitalServices #SocialMediaMarketing #FacebookAds #Reels #DigitalMarketing #Bhakkar #Kalurkot #Pakistan",
+  "youtube_title": "Business ka Social Media Kaise Shuru Karein? 3 Qadam | Nexora",
+  "images": [
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1203/v1/1.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1203/v1/2.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1203/v1/3.png"
+  ],
+  "video": "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1203/v1/short.mp4",
+  "history": [
+    {
+      "at": "2026-11-30T08:50:00+05:00",
+      "event": "created v1; 30 Nov (p1123), 1 Dec (p1201) and 2 Dec (p1202) 18:00 taken, so next free 18:00 slot"
+    }
+  ],
+  "metricool": null
+}
