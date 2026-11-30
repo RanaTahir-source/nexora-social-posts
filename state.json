@@ -36,5 +36,5 @@
     "2026-12-03T18:00": "p1203 (scheduled)",
     "2026-12-04T18:00": "p1123 (review)"
   },
-  "last_run": "2026-11-30T15:43 Run B: p1203 v1 ok -> scheduled 3 Dec 18:00; p1123 no ok, moved to 4 Dec 18:00; p1202 (2 Dec 18:00, ok needed by 12:00) still in review"
+  "last_run": "2026-11-30T20:41 Run B: no new decisions; p1202 (2 Dec 18:00, ok needed by 12:00) and p1123 (4 Dec 18:00) still in review"
 }
