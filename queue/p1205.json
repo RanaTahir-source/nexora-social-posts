@@ -1,0 +1,31 @@
+{
+  "ref": "p1205",
+  "version": 1,
+  "status": "review",
+  "title": "YouTube Channel SEO: kya check karein (carousel)",
+  "service": "youtube_seo",
+  "style": "carousel",
+  "publish_at": "2026-12-05T18:00:00+05:00",
+  "publish_at_label": "Hafta 5 Dec, shaam 6 baje",
+  "platforms": [
+    "Facebook",
+    "TikTok",
+    "YouTube"
+  ],
+  "caption": "یوٹیوب پر ویڈیوز ڈالتے ہیں مگر لوگوں تک نہیں پہنچتیں؟ 🎥\nاکثر کمی ویڈیو میں نہیں، اس کے عنوان، تفصیل اور سیٹنگز میں ہوتی ہے۔\nNexora کی ٹیم آپ کے چینل کا ٹائٹل، ڈسکرپشن، ٹیگز، تھمب نیلز اور چینل سیٹنگز بہتر کرتی ہے۔\nہم ویوز یا سبسکرائبرز کا کوئی وعدہ نہیں کرتے۔ پہلے مفت آڈٹ، پھر فیصلہ آپ کا۔\n\nمفت آڈٹ کے لیے فارم بھریں 👇\n🌐 https://nexoradsa.org/#contact\n📲 واٹس ایپ: 0345 0383301\n📧 info@nexoradsa.org\n\n#NexoraDigitalServices #YouTubeSEO #YouTubeChannel #ContentCreator #DigitalMarketing #Bhakkar #Kalurkot #Pakistan",
+  "youtube_title": "YouTube Videos Logon Tak Kyun Nahi Pohanchti? Channel SEO | Nexora",
+  "images": [
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1205/v1/1.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1205/v1/2.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1205/v1/3.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1205/v1/4.png"
+  ],
+  "video": "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1205/v1/short.mp4",
+  "history": [
+    {
+      "at": "2026-12-01T08:45:00+05:00",
+      "event": "created v1; 1 Dec (p1201), 2 Dec (p1202), 3 Dec (p1203) and 4 Dec (p1123) 18:00 taken, so next free 18:00 slot"
+    }
+  ],
+  "metricool": null
+}
