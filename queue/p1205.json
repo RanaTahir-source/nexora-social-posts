@@ -1,7 +1,7 @@
 {
   "ref": "p1205",
   "version": 1,
-  "status": "review",
+  "status": "scheduled",
   "title": "YouTube Channel SEO: kya check karein (carousel)",
   "service": "youtube_seo",
   "style": "carousel",
@@ -25,7 +25,15 @@
     {
       "at": "2026-12-01T08:45:00+05:00",
       "event": "created v1; 1 Dec (p1201), 2 Dec (p1202), 3 Dec (p1203) and 4 Dec (p1123) 18:00 taken, so next free 18:00 slot"
+    },
+    {
+      "at": "2026-12-03T08:43:00+05:00",
+      "event": "ok v1 (1 Dec 09:29 PKT) -> scheduled 5 Dec 18:00 on Facebook, TikTok, YouTube"
     }
   ],
-  "metricool": null
+  "metricool": {
+    "facebook": 451966776,
+    "tiktok": 451966797,
+    "youtube": 451966805
+  }
 }

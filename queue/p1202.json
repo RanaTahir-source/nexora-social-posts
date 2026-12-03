@@ -5,8 +5,8 @@
   "title": "Walidain ka WhatsApp AI agent: pehle / ab",
   "service": "school_parent_agent",
   "style": "problem_solution",
-  "publish_at": "2026-12-02T18:00:00+05:00",
-  "publish_at_label": "Budh 2 Dec, shaam 6 baje (ok Budh dopahar 12 baje se pehle chahiye)",
+  "publish_at": "2026-12-06T18:00:00+05:00",
+  "publish_at_label": "Itwar 6 Dec, shaam 6 baje (ok Itwar dopahar 12 baje se pehle chahiye)",
   "platforms": [
     "Facebook",
     "TikTok",
@@ -24,6 +24,10 @@
     {
       "at": "2026-11-29T08:50:00+05:00",
       "event": "created v1; 29 Nov, 30 Nov (p1123) and 1 Dec 18:00 taken, so next free 18:00 slot"
+    },
+    {
+      "at": "2026-12-03T08:46:00+05:00",
+      "event": "no ok before 2 Dec 12:00; 2 Dec 18:00 passed, moved to next free slot 6 Dec 18:00 (same v1, still in review)"
     }
   ],
   "metricool": null

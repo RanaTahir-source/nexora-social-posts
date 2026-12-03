@@ -1,0 +1,30 @@
+{
+  "ref": "p1207",
+  "version": 1,
+  "status": "review",
+  "title": "Agentic AI course: kya aap apna AI agent banana seekhna chahte hain? (question hook)",
+  "service": "agentic_ai_course",
+  "style": "question_hook",
+  "publish_at": "2026-12-07T18:00:00+05:00",
+  "publish_at_label": "Peer 7 Dec, shaam 6 baje (ok Peer dopahar 12 baje se pehle chahiye)",
+  "platforms": [
+    "Facebook",
+    "TikTok",
+    "YouTube"
+  ],
+  "caption": "کیا آپ اپنا AI ایجنٹ خود بنانا سیکھنا چاہتے ہیں؟ 🤖\nNexora کا 7 دن کا ایجنٹک AI کورس:\n✅ AI ایجنٹ بنانا سیکھیں\n✅ ایجنٹ سے ویب سائٹ، موبائل ایپ اور سافٹ ویئر بنوانا سیکھیں\nآن لائن بھی اور Nexora کی کمپیوٹر لیب میں بھی، لڑکے اور لڑکیاں دونوں کے لیے۔\n\nاگلے بیچ کی تفصیل کے لیے واٹس ایپ کریں 👇\n🌐 https://nexoradsa.org\n📲 واٹس ایپ: 0345 0383301\n📧 info@nexoradsa.org\n\n#NexoraDigitalServices #AgenticAI #AIAgents #AICourse #LearnAI #Bhakkar #Kalurkot #Pakistan",
+  "youtube_title": "Apna AI Agent Banana Seekhein | 7 Din ka Agentic AI Course | Nexora",
+  "images": [
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1207/v1/1.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1207/v1/2.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1207/v1/3.png"
+  ],
+  "video": "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1207/v1/short.mp4",
+  "history": [
+    {
+      "at": "2026-12-03T08:46:00+05:00",
+      "event": "created v1; 3 Dec (p1203), 4 Dec (p1123), 5 Dec (p1205) and 6 Dec (p1202, moved) 18:00 taken, so next free 18:00 slot"
+    }
+  ],
+  "metricool": null
+}
