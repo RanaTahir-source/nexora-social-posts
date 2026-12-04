@@ -1,0 +1,30 @@
+{
+  "ref": "p1208",
+  "version": 1,
+  "status": "review",
+  "title": "School attendance: 4 nishaniyan ke aap ke school ko digital hazri chahiye (checklist)",
+  "service": "school_attendance",
+  "style": "checklist",
+  "publish_at": "2026-12-08T18:00:00+05:00",
+  "publish_at_label": "Mangal 8 Dec, shaam 6 baje (ok Mangal dopahar 12 baje se pehle chahiye)",
+  "platforms": [
+    "Facebook",
+    "TikTok",
+    "YouTube"
+  ],
+  "caption": "کیا آپ کے اسکول میں حاضری اب بھی رجسٹر میں لگتی ہے؟ 👇\n✅ صبح حاضری میں کلاس کا وقت جاتا ہے\n✅ غیر حاضری کا والدین کو دیر سے پتا چلتا ہے\n✅ والدین بار بار فون کر کے پوچھتے ہیں\nNexora کی اسکول حاضری: بائیو میٹرک، چہرے کی شناخت اور QR کوڈ اسکین سے حاضری، اور غیر حاضری کا پیغام والدین کو واٹس ایپ یا SMS پر۔\n\nڈیمو کے لیے ابھی واٹس ایپ کریں 👇\n💬 https://wa.me/923450383301\n🌐 https://nexoradsa.org\n📲 واٹس ایپ: 0345 0383301\n📧 info@nexoradsa.org\n\n#NexoraDigitalServices #SchoolAttendance #SchoolSoftware #Biometric #FaceRecognition #QRCode #Bhakkar #Kalurkot",
+  "youtube_title": "School ki Hazri: Biometric, Face aur QR Code | Walidain ko WhatsApp/SMS | Nexora",
+  "images": [
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1208/v1/1.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1208/v1/2.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1208/v1/3.png"
+  ],
+  "video": "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1208/v1/short.mp4",
+  "history": [
+    {
+      "at": "2026-12-04T08:50:00+05:00",
+      "event": "created v1; 4-7 Dec 18:00 slots taken (p1123, p1205, p1202, p1207), so next free 18:00 slot"
+    }
+  ],
+  "metricool": null
+}
