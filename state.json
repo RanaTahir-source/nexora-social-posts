@@ -34,11 +34,11 @@
     "2026-11-29T18:00": "p1129 (scheduled)",
     "2026-12-01T18:00": "p1201 (scheduled)",
     "2026-12-03T18:00": "p1203 (scheduled)",
-    "2026-12-04T18:00": "p1123 (review)",
     "2026-12-05T18:00": "p1205 (scheduled)",
     "2026-12-06T18:00": "p1202 (review, moved from 2 Dec)",
     "2026-12-07T18:00": "p1207 (review)",
-    "2026-12-08T18:00": "p1208 (review)"
+    "2026-12-08T18:00": "p1208 (review)",
+    "2026-12-09T18:00": "p1123 (review, moved from 4 Dec)"
   },
-  "last_run": "2026-12-04T11:41 Run B: no new decisions (last decision p1205 on 1 Dec); p1123 (4 Dec 18:00) still in review, 6h19m away so not moved yet - moves to next free 18:00 at 15:41 run if no ok by 12:00; p1202, p1207, p1208 in review"
+  "last_run": "2026-12-04T15:41 Run B: no new decisions (last decision p1205 on 1 Dec); p1123 moved 4 Dec 18:00 -> 9 Dec 18:00 (no ok); p1202 (6 Dec), p1207 (7 Dec), p1208 (8 Dec) in review"
 }
