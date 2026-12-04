@@ -24,6 +24,10 @@
     {
       "at": "2026-12-03T08:46:00+05:00",
       "event": "created v1; 3 Dec (p1203), 4 Dec (p1123), 5 Dec (p1205) and 6 Dec (p1202, moved) 18:00 taken, so next free 18:00 slot"
+    },
+    {
+      "at": "2026-12-04T20:41:00+05:00",
+      "event": "change requested: 'is slide pr voice lagao Eleven lab sy'; on hold until ElevenLabs connector is reconnected"
     }
   ],
   "metricool": null

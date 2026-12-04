@@ -40,5 +40,8 @@
     "2026-12-08T18:00": "p1208 (review)",
     "2026-12-09T18:00": "p1123 (review, moved from 4 Dec)"
   },
-  "last_run": "2026-12-04T15:41 Run B: no new decisions (last decision p1205 on 1 Dec); p1123 moved 4 Dec 18:00 -> 9 Dec 18:00 (no ok); p1202 (6 Dec), p1207 (7 Dec), p1208 (8 Dec) in review"
+  "last_run": "2026-12-04T20:41 Run B: new decision p1207-v1 change (ElevenLabs voice) - blocked, ElevenLabs connector needs reconnect; p1202 (6 Dec), p1207 (7 Dec), p1208 (8 Dec), p1123 (9 Dec) still in review",
+  "pending": {
+    "p1207-v1": "change 'voice ElevenLabs se' received 4 Dec 19:30 PKT; waiting: ElevenLabs connector needs reconnect (shell cannot reach api.elevenlabs.io). Left unprocessed so the next run applies it. Ok needed before Mon 7 Dec 12:00 for 7 Dec 18:00."
+  }
 }
