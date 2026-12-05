@@ -1,11 +1,11 @@
 {
-  "next_rotation": 11,
+  "next_rotation": 0,
   "accounting_exe_ready": false,
   "recent_styles": [
-    "steps",
     "carousel",
     "question_hook",
-    "checklist"
+    "checklist",
+    "faq"
   ],
   "processed": {
     "p1122t-v1": "test (never schedule)",
@@ -38,9 +38,10 @@
     "2026-12-06T18:00": "p1202 (review, moved from 2 Dec)",
     "2026-12-07T18:00": "p1207 (review)",
     "2026-12-08T18:00": "p1208 (review)",
-    "2026-12-09T18:00": "p1123 (review, moved from 4 Dec)"
+    "2026-12-09T18:00": "p1123 (review, moved from 4 Dec)",
+    "2026-12-10T18:00": "p1210 (review)"
   },
-  "last_run": "2026-12-04T20:41 Run B: new decision p1207-v1 change (ElevenLabs voice) - blocked, ElevenLabs connector needs reconnect; p1202 (6 Dec), p1207 (7 Dec), p1208 (8 Dec), p1123 (9 Dec) still in review",
+  "last_run": "2026-12-05T08:41 Run A: no new decisions (p1207-v1 change still waiting for ElevenLabs reconnect); created p1210 all_services faq for 10 Dec 18:00; backlog all done",
   "pending": {
     "p1207-v1": "change 'voice ElevenLabs se' received 4 Dec 19:30 PKT; waiting: ElevenLabs connector needs reconnect (shell cannot reach api.elevenlabs.io). Left unprocessed so the next run applies it. Ok needed before Mon 7 Dec 12:00 for 7 Dec 18:00."
   }
