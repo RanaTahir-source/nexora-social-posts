@@ -36,14 +36,14 @@
     "2026-12-01T18:00": "p1201 (scheduled)",
     "2026-12-03T18:00": "p1203 (scheduled)",
     "2026-12-05T18:00": "p1205 (scheduled)",
-    "2026-12-06T18:00": "p1202 (review, moved from 2 Dec)",
     "2026-12-07T18:00": "p1207 (review)",
     "2026-12-08T18:00": "p1208 (review)",
     "2026-12-09T18:00": "p1123 (review, moved from 4 Dec)",
     "2026-12-10T18:00": "p1210 (review)",
-    "2026-12-11T18:00": "p1211 (scheduled)"
+    "2026-12-11T18:00": "p1211 (scheduled)",
+    "2026-12-12T18:00": "p1202 (review, moved from 6 Dec)"
   },
-  "last_run": "2026-12-06T11:41 Run B: no new decisions; p1207 change still waiting for ElevenLabs; p1202 ok needed before 6 Dec 12:00 (else moves to 7 Dec... next free slot at 15:41 run)",
+  "last_run": "2026-12-06T15:41 Run B: no new decisions; p1202 moved 6 Dec 18:00 -> 12 Dec 18:00 (no ok); p1207 change still waiting for ElevenLabs (ok needed before Mon 7 Dec 12:00)",
   "pending": {
     "p1207-v1": "change 'voice ElevenLabs se' received 4 Dec 19:30 PKT; waiting: ElevenLabs connector needs reconnect (shell cannot reach api.elevenlabs.io). Left unprocessed so the next run applies it. Ok needed before Mon 7 Dec 12:00 for 7 Dec 18:00."
   }
