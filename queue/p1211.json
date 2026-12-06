@@ -1,0 +1,32 @@
+{
+  "ref": "p1211",
+  "version": 1,
+  "status": "review",
+  "title": "School Software: 3 ghalat fehmiyan aur haqeeqat (myth/fact)",
+  "service": "school_software",
+  "style": "myth_fact",
+  "publish_at": "2026-12-11T18:00:00+05:00",
+  "publish_at_label": "Jumma 11 Dec, shaam 6 baje (ok Jumma dopahar 12 baje se pehle chahiye)",
+  "platforms": [
+    "Facebook",
+    "TikTok",
+    "YouTube"
+  ],
+  "caption": "اسکول سافٹ ویئر کے بارے میں 3 غلط فہمیاں، اور ان کی حقیقت 👇\n❌ فیس کی رسید ہاتھ سے لکھنی پڑتی ہے۔ ✅ فیس وصول ہوتے ہی رسید والدین کو واٹس ایپ پر خود چلی جاتی ہے۔\n❌ SMS کے لیے الگ ڈیوائس چاہیے۔ ✅ SMS سافٹ ویئر کے اندر ہی، اسکول کی اپنی SIM کے پیکج سے، کوئی اضافی ڈیوائس نہیں۔\n❌ ہر بچے کے لیے الگ ID۔ ✅ ایک خاندان کے کئی بچے ہوں تو والدین کو ایک ہی ID میں سب نظر آتے ہیں۔\nNexora اسکول سافٹ ویئر کی ایپ گوگل پلے پر موجود ہے، اردو اور انگلش میں۔\n\nڈیمو کے لیے ابھی واٹس ایپ کریں 👇\n📱 https://play.google.com/store/apps/details?id=com.ranatahir.schoolsuitemobile\n🌐 https://nexoradsa.org\n📲 واٹس ایپ: 0345 0383301\n📧 info@nexoradsa.org\n\n#NexoraDigitalServices #SchoolSoftware #SchoolManagement #FeeReceipt #WhatsApp #Bhakkar #Kalurkot",
+  "youtube_title": "Nexora School Software: 3 Ghalat Fehmiyan aur Haqeeqat | Fee Raseed WhatsApp Par",
+  "images": [
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1211/v1/1.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1211/v1/2.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1211/v1/3.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1211/v1/4.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1211/v1/5.png"
+  ],
+  "video": "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1211/v1/short.mp4",
+  "history": [
+    {
+      "at": "2026-12-06T08:50:00+05:00",
+      "event": "created v1; 6-10 Dec 18:00 slots taken (p1202, p1207, p1208, p1123, p1210), so next free 18:00 slot"
+    }
+  ],
+  "metricool": null
+}
