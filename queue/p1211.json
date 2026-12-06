@@ -1,7 +1,7 @@
 {
   "ref": "p1211",
   "version": 1,
-  "status": "review",
+  "status": "scheduled",
   "title": "School Software: 3 ghalat fehmiyan aur haqeeqat (myth/fact)",
   "service": "school_software",
   "style": "myth_fact",
@@ -26,7 +26,15 @@
     {
       "at": "2026-12-06T08:50:00+05:00",
       "event": "created v1; 6-10 Dec 18:00 slots taken (p1202, p1207, p1208, p1123, p1210), so next free 18:00 slot"
+    },
+    {
+      "at": "2026-12-06T10:42:00+05:00",
+      "event": "ok v1 (6 Dec 09:10 PKT) -> scheduled 11 Dec 18:00 on Facebook, TikTok, YouTube"
     }
   ],
-  "metricool": null
+  "metricool": {
+    "facebook": 456080414,
+    "tiktok": 456080424,
+    "youtube": 456080441
+  }
 }

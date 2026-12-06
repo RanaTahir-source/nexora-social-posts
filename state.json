@@ -16,7 +16,8 @@
     "p1129-v1": "ok -> scheduled 29 Nov 18:00 (FB 443954803, TikTok 443954811, YouTube 443954822)",
     "p1201-v1": "ok -> scheduled 1 Dec 18:00 (FB 445165467, TikTok 445165478, YouTube 445165481)",
     "p1203-v1": "ok -> scheduled 3 Dec 18:00 (FB 447501462, TikTok 447501494, YouTube 447501531)",
-    "p1205-v1": "ok -> scheduled 5 Dec 18:00 (FB 451966776, TikTok 451966797, YouTube 451966805)"
+    "p1205-v1": "ok -> scheduled 5 Dec 18:00 (FB 451966776, TikTok 451966797, YouTube 451966805)",
+    "p1211-v1": "ok -> scheduled 11 Dec 18:00 (FB 456080414, TikTok 456080424, YouTube 456080441)"
   },
   "backlog_done": [
     "p1123r: skipped (Mon 23 Nov 11:00 too close for a 6h ok; old version stands)",
@@ -40,9 +41,9 @@
     "2026-12-08T18:00": "p1208 (review)",
     "2026-12-09T18:00": "p1123 (review, moved from 4 Dec)",
     "2026-12-10T18:00": "p1210 (review)",
-    "2026-12-11T18:00": "p1211 (review)"
+    "2026-12-11T18:00": "p1211 (scheduled)"
   },
-  "last_run": "2026-12-06T08:41 Run A: no new decisions (Rana ka koi jawab 4 Dec 19:30 ke baad nahi); p1207-v1 change still waiting for ElevenLabs (no connector in session); p1202 ok needed before 6 Dec 12:00; created p1211 (school_software, myth_fact) for 11 Dec 18:00; backlog already complete",
+  "last_run": "2026-12-06T10:41 Run B: p1211-v1 ok -> scheduled 11 Dec 18:00; p1207 change still waiting for ElevenLabs; p1202 ok needed before 6 Dec 12:00",
   "pending": {
     "p1207-v1": "change 'voice ElevenLabs se' received 4 Dec 19:30 PKT; waiting: ElevenLabs connector needs reconnect (shell cannot reach api.elevenlabs.io). Left unprocessed so the next run applies it. Ok needed before Mon 7 Dec 12:00 for 7 Dec 18:00."
   }
