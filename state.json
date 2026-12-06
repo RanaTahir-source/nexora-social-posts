@@ -43,7 +43,7 @@
     "2026-12-10T18:00": "p1210 (review)",
     "2026-12-11T18:00": "p1211 (scheduled)"
   },
-  "last_run": "2026-12-06T10:41 Run B: p1211-v1 ok -> scheduled 11 Dec 18:00; p1207 change still waiting for ElevenLabs; p1202 ok needed before 6 Dec 12:00",
+  "last_run": "2026-12-06T11:41 Run B: no new decisions; p1207 change still waiting for ElevenLabs; p1202 ok needed before 6 Dec 12:00 (else moves to 7 Dec... next free slot at 15:41 run)",
   "pending": {
     "p1207-v1": "change 'voice ElevenLabs se' received 4 Dec 19:30 PKT; waiting: ElevenLabs connector needs reconnect (shell cannot reach api.elevenlabs.io). Left unprocessed so the next run applies it. Ok needed before Mon 7 Dec 12:00 for 7 Dec 18:00."
   }
