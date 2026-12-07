@@ -44,7 +44,7 @@
     "2026-12-12T18:00": "p1202 (review, moved from 6 Dec)",
     "2026-12-13T18:00": "p1213 (review)"
   },
-  "last_run": "2026-12-07T08:41 Run A: no new decisions; p1207 change still waiting for ElevenLabs (ok needed before 12:00 today); created p1213 v1 (seo_free_audit, steps) for 13 Dec 18:00; backlog already complete",
+  "last_run": "2026-12-07T10:41 Run B: no new decisions; p1207 change still waiting for ElevenLabs (ok needed before 12:00 today for 7 Dec 18:00)",
   "pending": {
     "p1207-v1": "change 'voice ElevenLabs se' received 4 Dec 19:30 PKT; waiting: ElevenLabs connector needs reconnect (shell cannot reach api.elevenlabs.io). Left unprocessed so the next run applies it. Ok needed before Mon 7 Dec 12:00 for 7 Dec 18:00."
   }
