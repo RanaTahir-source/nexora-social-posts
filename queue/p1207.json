@@ -5,8 +5,8 @@
   "title": "Agentic AI course: kya aap apna AI agent banana seekhna chahte hain? (question hook)",
   "service": "agentic_ai_course",
   "style": "question_hook",
-  "publish_at": "2026-12-07T18:00:00+05:00",
-  "publish_at_label": "Peer 7 Dec, shaam 6 baje (ok Peer dopahar 12 baje se pehle chahiye)",
+  "publish_at": "2026-12-14T18:00:00+05:00",
+  "publish_at_label": "Peer 14 Dec, shaam 6 baje (ok Peer dopahar 12 baje se pehle chahiye)",
   "platforms": [
     "Facebook",
     "TikTok",
@@ -28,6 +28,10 @@
     {
       "at": "2026-12-04T20:41:00+05:00",
       "event": "change requested: 'is slide pr voice lagao Eleven lab sy'; on hold until ElevenLabs connector is reconnected"
+    },
+    {
+      "at": "2026-12-07T15:41:00+05:00",
+      "event": "still review (voice change on hold, ElevenLabs not connected); 7 Dec 18:00 under 6h away; 8-13 Dec 18:00 taken -> moved to 14 Dec 18:00"
     }
   ],
   "metricool": null
