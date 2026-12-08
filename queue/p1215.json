@@ -1,7 +1,7 @@
 {
   "ref": "p1215",
   "version": 1,
-  "status": "review",
+  "status": "scheduled",
   "title": "WhatsApp AI agent: pehle aur ab (sawal aur order)",
   "service": "ai_agents",
   "style": "problem_solution",
@@ -25,7 +25,15 @@
     {
       "at": "2026-12-08T08:45:00+05:00",
       "event": "created v1; 8-14 Dec 18:00 slots taken, so next free 18:00 slot (15 Dec)"
+    },
+    {
+      "at": "2026-12-08T15:42:00+05:00",
+      "event": "ok v1 (8 Dec 13:07 PKT) -> scheduled 15 Dec 18:00 (FB 459121446, TikTok 459121465, YouTube 459121483)"
     }
   ],
-  "metricool": null
+  "metricool": {
+    "facebook": 459121446,
+    "tiktok": 459121465,
+    "youtube": 459121483
+  }
 }

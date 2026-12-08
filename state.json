@@ -18,7 +18,8 @@
     "p1203-v1": "ok -> scheduled 3 Dec 18:00 (FB 447501462, TikTok 447501494, YouTube 447501531)",
     "p1205-v1": "ok -> scheduled 5 Dec 18:00 (FB 451966776, TikTok 451966797, YouTube 451966805)",
     "p1211-v1": "ok -> scheduled 11 Dec 18:00 (FB 456080414, TikTok 456080424, YouTube 456080441)",
-    "p1213-v1": "ok -> scheduled 13 Dec 18:00 (FB 458794500, TikTok 458794512, YouTube 458794527)"
+    "p1213-v1": "ok -> scheduled 13 Dec 18:00 (FB 458794500, TikTok 458794512, YouTube 458794527)",
+    "p1215-v1": "ok -> scheduled 15 Dec 18:00 (FB 459121446, TikTok 459121465, YouTube 459121483)"
   },
   "backlog_done": [
     "p1123r: skipped (Mon 23 Nov 11:00 too close for a 6h ok; old version stands)",
@@ -37,16 +38,16 @@
     "2026-12-01T18:00": "p1201 (scheduled)",
     "2026-12-03T18:00": "p1203 (scheduled)",
     "2026-12-05T18:00": "p1205 (scheduled)",
-    "2026-12-08T18:00": "p1208 (review)",
     "2026-12-09T18:00": "p1123 (review, moved from 4 Dec)",
     "2026-12-10T18:00": "p1210 (review)",
     "2026-12-11T18:00": "p1211 (scheduled)",
     "2026-12-12T18:00": "p1202 (review, moved from 6 Dec)",
     "2026-12-13T18:00": "p1213 (scheduled)",
     "2026-12-14T18:00": "p1207 (review, moved from 7 Dec)",
-    "2026-12-15T18:00": "p1215 (review)"
+    "2026-12-15T18:00": "p1215 (scheduled)",
+    "2026-12-16T18:00": "p1208 (review, moved from 8 Dec)"
   },
-  "last_run": "2026-12-08T11:41 Run B: no new decisions; p1208 still in review (ok needed before 12:00 today, else moves at 15:41); p1207 voice change still on hold (ElevenLabs)",
+  "last_run": "2026-12-08T15:41 Run B: p1215 ok -> scheduled 15 Dec 18:00; p1208 no ok -> moved to 16 Dec 18:00; p1207 voice change still on hold (ElevenLabs)",
   "pending": {
     "p1207-v1": "change 'voice ElevenLabs se' received 4 Dec 19:30 PKT; waiting: ElevenLabs connector not available in runs. Left unprocessed so the next run applies it. Now 14 Dec 18:00; ok needed before Mon 14 Dec 12:00."
   }
