@@ -47,7 +47,7 @@
     "2026-12-15T18:00": "p1215 (scheduled)",
     "2026-12-16T18:00": "p1208 (review, moved from 8 Dec)"
   },
-  "last_run": "2026-12-08T15:41 Run B: p1215 ok -> scheduled 15 Dec 18:00; p1208 no ok -> moved to 16 Dec 18:00; p1207 voice change still on hold (ElevenLabs)",
+  "last_run": "2026-12-08T20:41 Run B: no new decisions; p1123 (9 Dec 18:00) still in review, ok needed before 9 Dec 12:00; p1207 voice change still on hold (ElevenLabs)",
   "pending": {
     "p1207-v1": "change 'voice ElevenLabs se' received 4 Dec 19:30 PKT; waiting: ElevenLabs connector not available in runs. Left unprocessed so the next run applies it. Now 14 Dec 18:00; ok needed before Mon 14 Dec 12:00."
   }
