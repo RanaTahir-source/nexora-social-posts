@@ -1,7 +1,7 @@
 {
   "ref": "p1213",
   "version": 1,
-  "status": "review",
+  "status": "scheduled",
   "title": "Free Audit + SEO: muft audit kaise karwayein (3 qadam)",
   "service": "seo_free_audit",
   "style": "steps",
@@ -26,7 +26,15 @@
     {
       "at": "2026-12-07T08:50:00+05:00",
       "event": "created v1; 7-12 Dec 18:00 slots taken (p1207, p1208, p1123, p1210, p1211, p1202), so next free 18:00 slot"
+    },
+    {
+      "at": "2026-12-08T08:42:00+05:00",
+      "event": "ok v1 (7 Dec 22:42) -> scheduled 13 Dec 18:00 FB/TikTok/YouTube, confirmed with getScheduledPosts"
     }
   ],
-  "metricool": null
+  "metricool": {
+    "facebook": 458794500,
+    "tiktok": 458794512,
+    "youtube": 458794527
+  }
 }

@@ -1,11 +1,11 @@
 {
-  "next_rotation": 2,
+  "next_rotation": 3,
   "accounting_exe_ready": false,
   "recent_styles": [
-    "checklist",
     "faq",
     "myth_fact",
-    "steps"
+    "steps",
+    "problem_solution"
   ],
   "processed": {
     "p1122t-v1": "test (never schedule)",
@@ -17,7 +17,8 @@
     "p1201-v1": "ok -> scheduled 1 Dec 18:00 (FB 445165467, TikTok 445165478, YouTube 445165481)",
     "p1203-v1": "ok -> scheduled 3 Dec 18:00 (FB 447501462, TikTok 447501494, YouTube 447501531)",
     "p1205-v1": "ok -> scheduled 5 Dec 18:00 (FB 451966776, TikTok 451966797, YouTube 451966805)",
-    "p1211-v1": "ok -> scheduled 11 Dec 18:00 (FB 456080414, TikTok 456080424, YouTube 456080441)"
+    "p1211-v1": "ok -> scheduled 11 Dec 18:00 (FB 456080414, TikTok 456080424, YouTube 456080441)",
+    "p1213-v1": "ok -> scheduled 13 Dec 18:00 (FB 458794500, TikTok 458794512, YouTube 458794527)"
   },
   "backlog_done": [
     "p1123r: skipped (Mon 23 Nov 11:00 too close for a 6h ok; old version stands)",
@@ -41,10 +42,11 @@
     "2026-12-10T18:00": "p1210 (review)",
     "2026-12-11T18:00": "p1211 (scheduled)",
     "2026-12-12T18:00": "p1202 (review, moved from 6 Dec)",
-    "2026-12-13T18:00": "p1213 (review)",
-    "2026-12-14T18:00": "p1207 (review, moved from 7 Dec)"
+    "2026-12-13T18:00": "p1213 (scheduled)",
+    "2026-12-14T18:00": "p1207 (review, moved from 7 Dec)",
+    "2026-12-15T18:00": "p1215 (review)"
   },
-  "last_run": "2026-12-07T20:41 Run B: no new decisions; nothing within 6h of publish (next: p1208 8 Dec 18:00, ok needed before 12:00); p1207 voice change still on hold (ElevenLabs)",
+  "last_run": "2026-12-08T08:41 Run A: p1213 ok -> scheduled 13 Dec 18:00; created p1215 (ai_agents, problem_solution) for 15 Dec 18:00; p1208 still in review (ok needed before 12:00 today); p1207 voice change still on hold (ElevenLabs); backlog all done",
   "pending": {
     "p1207-v1": "change 'voice ElevenLabs se' received 4 Dec 19:30 PKT; waiting: ElevenLabs connector not available in runs. Left unprocessed so the next run applies it. Now 14 Dec 18:00; ok needed before Mon 14 Dec 12:00."
   }

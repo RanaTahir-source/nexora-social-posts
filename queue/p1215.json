@@ -1,0 +1,31 @@
+{
+  "ref": "p1215",
+  "version": 1,
+  "status": "review",
+  "title": "WhatsApp AI agent: pehle aur ab (sawal aur order)",
+  "service": "ai_agents",
+  "style": "problem_solution",
+  "publish_at": "2026-12-15T18:00:00+05:00",
+  "publish_at_label": "Mangal 15 Dec, shaam 6 baje (ok Mangal dopahar 12 baje se pehle chahiye)",
+  "platforms": [
+    "Facebook",
+    "TikTok",
+    "YouTube"
+  ],
+  "caption": "واٹس ایپ پر کسٹمر کا سوال آیا، اور آپ مصروف تھے؟ 📱\nپہلے: ہر سوال کا جواب خود، آرڈر کی تفصیل بار بار پوچھنی پڑتی۔\nاب: Nexora کا AI ایجنٹ واٹس ایپ پر سوالوں کے جواب دیتا ہے اور آرڈر لیتا ہے۔\nجہاں انسان کی ضرورت ہو، وہاں آپ کی ٹیم کو بتا دیتا ہے۔\nہوٹل، ریسٹورنٹ اور پیزا شاپ کے لیے آرڈر ایجنٹ کا ڈیمو تیار ہے۔\n\nڈیمو کے لیے ابھی واٹس ایپ کریں 👇\n💬 https://wa.me/923450383301\n🌐 https://nexoradsa.org\n📲 واٹس ایپ: 0345 0383301\n📧 info@nexoradsa.org\n\n#NexoraDigitalServices #AIAgent #WhatsAppAI #WhatsAppOrders #Restaurant #Bhakkar #Kalurkot #Pakistan",
+  "youtube_title": "WhatsApp AI Agent: Pehle aur Ab | Sawal ka Jawab aur Order | Nexora",
+  "images": [
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1215/v1/1.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1215/v1/2.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1215/v1/3.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1215/v1/4.png"
+  ],
+  "video": "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1215/v1/short.mp4",
+  "history": [
+    {
+      "at": "2026-12-08T08:45:00+05:00",
+      "event": "created v1; 8-14 Dec 18:00 slots taken, so next free 18:00 slot (15 Dec)"
+    }
+  ],
+  "metricool": null
+}
