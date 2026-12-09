@@ -1,11 +1,11 @@
 {
-  "next_rotation": 3,
+  "next_rotation": 4,
   "accounting_exe_ready": false,
   "recent_styles": [
-    "faq",
     "myth_fact",
     "steps",
-    "problem_solution"
+    "problem_solution",
+    "tip"
   ],
   "processed": {
     "p1122t-v1": "test (never schedule)",
@@ -45,9 +45,10 @@
     "2026-12-13T18:00": "p1213 (scheduled)",
     "2026-12-14T18:00": "p1207 (review, moved from 7 Dec)",
     "2026-12-15T18:00": "p1215 (scheduled)",
-    "2026-12-16T18:00": "p1208 (review, moved from 8 Dec)"
+    "2026-12-16T18:00": "p1208 (review, moved from 8 Dec)",
+    "2026-12-17T18:00": "p1217 (review)"
   },
-  "last_run": "2026-12-08T20:41 Run B: no new decisions; p1123 (9 Dec 18:00) still in review, ok needed before 9 Dec 12:00; p1207 voice change still on hold (ElevenLabs)",
+  "last_run": "2026-12-09T08:41 Run A: no new decisions; p1217 v1 web_software_apps tip created (17 Dec 18:00, review); backlog all closed; p1207 voice change still on hold (ElevenLabs)",
   "pending": {
     "p1207-v1": "change 'voice ElevenLabs se' received 4 Dec 19:30 PKT; waiting: ElevenLabs connector not available in runs. Left unprocessed so the next run applies it. Now 14 Dec 18:00; ok needed before Mon 14 Dec 12:00."
   }
