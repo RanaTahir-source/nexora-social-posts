@@ -19,7 +19,8 @@
     "p1205-v1": "ok -> scheduled 5 Dec 18:00 (FB 451966776, TikTok 451966797, YouTube 451966805)",
     "p1211-v1": "ok -> scheduled 11 Dec 18:00 (FB 456080414, TikTok 456080424, YouTube 456080441)",
     "p1213-v1": "ok -> scheduled 13 Dec 18:00 (FB 458794500, TikTok 458794512, YouTube 458794527)",
-    "p1215-v1": "ok -> scheduled 15 Dec 18:00 (FB 459121446, TikTok 459121465, YouTube 459121483)"
+    "p1215-v1": "ok -> scheduled 15 Dec 18:00 (FB 459121446, TikTok 459121465, YouTube 459121483)",
+    "p1217-v1": "ok -> scheduled 17 Dec 18:00 (FB 460352192, TikTok 460352210, YouTube 460352218)"
   },
   "backlog_done": [
     "p1123r: skipped (Mon 23 Nov 11:00 too close for a 6h ok; old version stands)",
@@ -46,9 +47,9 @@
     "2026-12-14T18:00": "p1207 (review, moved from 7 Dec)",
     "2026-12-15T18:00": "p1215 (scheduled)",
     "2026-12-16T18:00": "p1208 (review, moved from 8 Dec)",
-    "2026-12-17T18:00": "p1217 (review)"
+    "2026-12-17T18:00": "p1217 (scheduled)"
   },
-  "last_run": "2026-12-09T08:41 Run A: no new decisions; p1217 v1 web_software_apps tip created (17 Dec 18:00, review); backlog all closed; p1207 voice change still on hold (ElevenLabs)",
+  "last_run": "2026-12-09T10:41 Run B: p1217 ok -> scheduled 17 Dec 18:00; p1123 still review for today 18:00 (ok needed before 12:00, else moves); p1207 still on hold (ElevenLabs)",
   "pending": {
     "p1207-v1": "change 'voice ElevenLabs se' received 4 Dec 19:30 PKT; waiting: ElevenLabs connector not available in runs. Left unprocessed so the next run applies it. Now 14 Dec 18:00; ok needed before Mon 14 Dec 12:00."
   }
