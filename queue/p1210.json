@@ -5,8 +5,8 @@
   "title": "Nexora ki tamam services: 3 aham sawal (FAQ)",
   "service": "all_services",
   "style": "faq",
-  "publish_at": "2026-12-10T18:00:00+05:00",
-  "publish_at_label": "Jumeraat 10 Dec, shaam 6 baje (ok Jumeraat dopahar 12 baje se pehle chahiye)",
+  "publish_at": "2026-12-20T18:00:00+05:00",
+  "publish_at_label": "Itwar 20 Dec, shaam 6 baje (ok Itwar dopahar 12 baje se pehle chahiye)",
   "platforms": [
     "Facebook",
     "TikTok",
@@ -24,6 +24,10 @@
     {
       "at": "2026-12-05T08:50:00+05:00",
       "event": "created v1; 5-9 Dec 18:00 slots taken (p1205, p1202, p1207, p1208, p1123), so next free 18:00 slot"
+    },
+    {
+      "at": "2026-12-10T15:42:00+05:00",
+      "event": "no ok 6h before 10 Dec 18:00; moved to next free 18:00 slot (20 Dec)"
     }
   ],
   "metricool": null
