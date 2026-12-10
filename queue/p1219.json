@@ -1,12 +1,12 @@
 {
   "ref": "p1219",
   "version": 1,
-  "status": "review",
+  "status": "scheduled",
   "title": "Facebook Page Optimization: 4 nishaniyan ke page ko behtari chahiye",
   "service": "fb_page_optimization",
   "style": "checklist",
   "publish_at": "2026-12-19T18:00:00+05:00",
-  "publish_at_label": "Hafta 19 Dec, shaam 6 baje (ok Hafta dopahar 12 baje se pehle chahiye)",
+  "publish_at_label": "Hafta 19 Dec, shaam 6 baje (scheduled)",
   "platforms": [
     "Facebook",
     "TikTok",
@@ -24,7 +24,15 @@
     {
       "at": "2026-12-10T08:50:00+05:00",
       "event": "created v1; 10-18 Dec 18:00 slots taken, so next free 18:00 slot (19 Dec)"
+    },
+    {
+      "at": "2026-12-10T10:42:00+05:00",
+      "event": "ok v1 received 10:06 PKT; scheduled 19 Dec 18:00 on Facebook, TikTok, YouTube"
     }
   ],
-  "metricool": null
+  "metricool": {
+    "facebook": 461907372,
+    "tiktok": 461907382,
+    "youtube": 461907389
+  }
 }
