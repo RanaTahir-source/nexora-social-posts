@@ -21,7 +21,9 @@
     "p1213-v1": "ok -> scheduled 13 Dec 18:00 (FB 458794500, TikTok 458794512, YouTube 458794527)",
     "p1215-v1": "ok -> scheduled 15 Dec 18:00 (FB 459121446, TikTok 459121465, YouTube 459121483)",
     "p1217-v1": "ok -> scheduled 17 Dec 18:00 (FB 460352192, TikTok 460352210, YouTube 460352218)",
-    "p1219-v1": "ok -> scheduled 19 Dec 18:00 (FB 461907372, TikTok 461907382, YouTube 461907389)"
+    "p1219-v1": "ok -> scheduled 19 Dec 18:00 (FB 461907372, TikTok 461907382, YouTube 461907389)",
+    "p1207-v1": "change 'voice ElevenLabs se' -> v2 pushed 11 Dec 10:50 (voice-over on short.mp4), review",
+    "p1221-v1": "ok -> scheduled 21 Dec 18:00 (FB 463454297, TikTok 463454309, YouTube 463454315)"
   },
   "backlog_done": [
     "p1123r: skipped (Mon 23 Nov 11:00 too close for a 6h ok; old version stands)",
@@ -43,17 +45,15 @@
     "2026-12-11T18:00": "p1211 (scheduled)",
     "2026-12-12T18:00": "p1202 (review, moved from 6 Dec)",
     "2026-12-13T18:00": "p1213 (scheduled)",
-    "2026-12-14T18:00": "p1207 (review, moved from 7 Dec)",
+    "2026-12-14T18:00": "p1207 (review v2, voice-over)",
     "2026-12-15T18:00": "p1215 (scheduled)",
     "2026-12-16T18:00": "p1208 (review, moved from 8 Dec)",
     "2026-12-17T18:00": "p1217 (scheduled)",
     "2026-12-18T18:00": "p1123 (review, moved from 9 Dec)",
     "2026-12-19T18:00": "p1219 (scheduled)",
     "2026-12-20T18:00": "p1210 (review, moved from 10 Dec)",
-    "2026-12-21T18:00": "p1221 (review)"
+    "2026-12-21T18:00": "p1221 (scheduled)"
   },
-  "last_run": "2026-12-11T08:41 Run A: p1221 v1 school_parent_agent myth_fact (review, 21 Dec 18:00); no new decisions; p1207 voice blocked (ElevenLabs download host not allowed)",
-  "pending": {
-    "p1207-v1": "change 'voice ElevenLabs se' received 4 Dec. 11 Dec: ElevenLabs connector now works and the Urdu voice-over was generated (flow lACXqLVAzxfFSEAIrvW2, voice Poiison, 3 clips), but this run cannot download it: elevenlabsusercontent.com is blocked by the session network allowlist. Left unprocessed. Now 14 Dec 18:00; ok needed before Mon 14 Dec 12:00."
-  }
+  "last_run": "2026-12-11T10:41 Run B: p1221 v1 ok -> scheduled 21 Dec 18:00 (FB/TikTok/YT); p1207 v2 pushed with ElevenLabs voice-over (review)",
+  "pending": {}
 }
