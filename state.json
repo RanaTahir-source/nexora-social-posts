@@ -1,11 +1,11 @@
 {
-  "next_rotation": 5,
+  "next_rotation": 6,
   "accounting_exe_ready": false,
   "recent_styles": [
-    "steps",
     "problem_solution",
     "tip",
-    "checklist"
+    "checklist",
+    "myth_fact"
   ],
   "processed": {
     "p1122t-v1": "test (never schedule)",
@@ -49,10 +49,11 @@
     "2026-12-17T18:00": "p1217 (scheduled)",
     "2026-12-18T18:00": "p1123 (review, moved from 9 Dec)",
     "2026-12-19T18:00": "p1219 (scheduled)",
-    "2026-12-20T18:00": "p1210 (review, moved from 10 Dec)"
+    "2026-12-20T18:00": "p1210 (review, moved from 10 Dec)",
+    "2026-12-21T18:00": "p1221 (review)"
   },
-  "last_run": "2026-12-10T20:41 Run B: no new decisions; nothing within 6h of publish; p1207 still on hold (ElevenLabs)",
+  "last_run": "2026-12-11T08:41 Run A: p1221 v1 school_parent_agent myth_fact (review, 21 Dec 18:00); no new decisions; p1207 voice blocked (ElevenLabs download host not allowed)",
   "pending": {
-    "p1207-v1": "change 'voice ElevenLabs se' received 4 Dec 19:30 PKT; waiting: ElevenLabs connector not available in runs. Left unprocessed so the next run applies it. Now 14 Dec 18:00; ok needed before Mon 14 Dec 12:00."
+    "p1207-v1": "change 'voice ElevenLabs se' received 4 Dec. 11 Dec: ElevenLabs connector now works and the Urdu voice-over was generated (flow lACXqLVAzxfFSEAIrvW2, voice Poiison, 3 clips), but this run cannot download it: elevenlabsusercontent.com is blocked by the session network allowlist. Left unprocessed. Now 14 Dec 18:00; ok needed before Mon 14 Dec 12:00."
   }
 }

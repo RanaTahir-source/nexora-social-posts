@@ -1,0 +1,32 @@
+{
+  "ref": "p1221",
+  "version": 1,
+  "status": "review",
+  "title": "Parents' WhatsApp AI agent: 3 ghalat fehmiyan aur haqeeqat (myth/fact)",
+  "service": "school_parent_agent",
+  "style": "myth_fact",
+  "publish_at": "2026-12-21T18:00:00+05:00",
+  "publish_at_label": "Peer 21 Dec, shaam 6 baje (ok Peer dopahar 12 baje se pehle chahiye)",
+  "platforms": [
+    "Facebook",
+    "TikTok",
+    "YouTube"
+  ],
+  "caption": "والدین کے واٹس ایپ AI ایجنٹ کے بارے میں 3 غلط فہمیاں، اور ان کی حقیقت 👇\n❌ فیس بیلنس یا حاضری پوچھنے کے لیے اسکول فون کرنا پڑتا ہے۔ ✅ ایجنٹ واٹس ایپ پر فیس بیلنس، حاضری، اسکول ٹائمنگ اور بچے کی پروگریس کا جواب دیتا ہے۔\n❌ شکایت کے لیے والدین کو خود اسکول آنا پڑتا ہے۔ ✅ ایجنٹ شکایت ٹیکسٹ یا وائس میسج سے لے لیتا ہے۔\n❌ یہ ایجنٹ ہر سافٹ ویئر کے ساتھ خود آتا ہے۔ ✅ یہ آن ڈیمانڈ لگایا جاتا ہے اور اس کے الگ چارجز ہیں۔\n\nاپنے اسکول کے لیے ڈیمو دیکھنے کو ابھی واٹس ایپ کریں 👇\n🌐 https://nexoradsa.org\n📲 واٹس ایپ: 0345 0383301\n📧 info@nexoradsa.org\n\n#NexoraDigitalServices #SchoolSoftware #WhatsAppAI #AIAgent #Parents #Bhakkar #Kalurkot",
+  "youtube_title": "Walidain ka WhatsApp AI Agent: 3 Ghalat Fehmiyan aur Haqeeqat | Nexora",
+  "images": [
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1221/v1/1.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1221/v1/2.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1221/v1/3.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1221/v1/4.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1221/v1/5.png"
+  ],
+  "video": "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1221/v1/short.mp4",
+  "history": [
+    {
+      "at": "2026-12-11T08:45:00+05:00",
+      "event": "created v1; 11-20 Dec 18:00 slots taken, so next free 18:00 slot"
+    }
+  ],
+  "metricool": null
+}
