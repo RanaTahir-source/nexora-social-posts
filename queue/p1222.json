@@ -1,7 +1,7 @@
 {
   "ref": "p1222",
   "version": 1,
-  "status": "review",
+  "status": "scheduled",
   "title": "Social media aur ads: kaam Nexora ki team sambhalti hai (carousel)",
   "service": "social_media_ads",
   "style": "carousel",
@@ -25,7 +25,15 @@
     {
       "at": "2026-12-12T08:50:00+05:00",
       "event": "created v1; 12-21 Dec 18:00 slots taken, so next free 18:00 slot"
+    },
+    {
+      "at": "2026-12-12T10:42:00+05:00",
+      "event": "ok v1 (received 09:01 PKT, >6h before) -> scheduled 22 Dec 18:00 FB/TikTok/YouTube"
     }
   ],
-  "metricool": null
+  "metricool": {
+    "facebook": 464867603,
+    "tiktok": 464867613,
+    "youtube": 464867624
+  }
 }
