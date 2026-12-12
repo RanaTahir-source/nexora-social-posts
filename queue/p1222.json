@@ -1,0 +1,31 @@
+{
+  "ref": "p1222",
+  "version": 1,
+  "status": "review",
+  "title": "Social media aur ads: kaam Nexora ki team sambhalti hai (carousel)",
+  "service": "social_media_ads",
+  "style": "carousel",
+  "publish_at": "2026-12-22T18:00:00+05:00",
+  "publish_at_label": "Mangal 22 Dec, shaam 6 baje (ok Mangal dopahar 12 baje se pehle chahiye)",
+  "platforms": [
+    "Facebook",
+    "TikTok",
+    "YouTube"
+  ],
+  "caption": "کاروبار اچھا ہے، مگر سوشل میڈیا خاموش ہے؟ 📱\nپیج پر ہفتوں سے پوسٹ نہیں؟ ریلز کا وقت نہیں؟ اشتہار الجھا ہوا لگتا ہے؟\nNexora کی ٹیم یہ کام سنبھالتی ہے:\n✅ سوشل میڈیا مینجمنٹ\n✅ ایڈ میکنگ: پوسٹس اور ریلز\n✅ پیڈ ایڈز مینجمنٹ\n✅ سوشل میڈیا گروتھ\nہم فالوورز یا سیل کے نمبروں کا وعدہ نہیں کرتے، صاف اور ایماندار کام کرتے ہیں۔\n\nاپنا کاروبار اور پیج کا لنک ابھی واٹس ایپ کریں 👇\n🌐 https://nexoradsa.org\n📲 واٹس ایپ: 0345 0383301\n📧 info@nexoradsa.org\n\n#NexoraDigitalServices #SocialMediaMarketing #FacebookAds #Reels #AdMaking #DigitalMarketing #Bhakkar #Kalurkot",
+  "youtube_title": "Business ka Social Media Khamosh Hai? Nexora ki Team Sambhalti Hai | Nexora",
+  "images": [
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1222/v1/1.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1222/v1/2.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1222/v1/3.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1222/v1/4.png"
+  ],
+  "video": "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1222/v1/short.mp4",
+  "history": [
+    {
+      "at": "2026-12-12T08:50:00+05:00",
+      "event": "created v1; 12-21 Dec 18:00 slots taken, so next free 18:00 slot"
+    }
+  ],
+  "metricool": null
+}
