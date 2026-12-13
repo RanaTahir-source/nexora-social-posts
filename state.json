@@ -25,7 +25,8 @@
     "p1207-v1": "change 'voice ElevenLabs se' -> v2 pushed 11 Dec 10:50 (voice-over on short.mp4), review",
     "p1221-v1": "ok -> scheduled 21 Dec 18:00 (FB 463454297, TikTok 463454309, YouTube 463454315)",
     "p1207-v2": "ok -> scheduled 14 Dec 18:00 (FB 463724672, TikTok 463724706, YouTube 463724735)",
-    "p1222-v1": "ok -> scheduled 22 Dec 18:00 (FB 464867603, TikTok 464867613, YouTube 464867624)"
+    "p1222-v1": "ok -> scheduled 22 Dec 18:00 (FB 464867603, TikTok 464867613, YouTube 464867624)",
+    "p1224-v1": "ok -> scheduled 24 Dec 18:00 (FB 466364469, TikTok 466364486, YouTube 466364499)"
   },
   "backlog_done": [
     "p1123r: skipped (Mon 23 Nov 11:00 too close for a 6h ok; old version stands)",
@@ -56,8 +57,8 @@
     "2026-12-21T18:00": "p1221 (scheduled)",
     "2026-12-22T18:00": "p1222 (scheduled)",
     "2026-12-23T18:00": "p1202 (review, moved from 12 Dec)",
-    "2026-12-24T18:00": "p1224 (review)"
+    "2026-12-24T18:00": "p1224 (scheduled)"
   },
-  "last_run": "2026-12-13T15:41 Run B: no new decisions; reviews pending p1208 (16 Dec), p1123 (18 Dec), p1210 (20 Dec), p1202 (23 Dec), p1224 (24 Dec)",
+  "last_run": "2026-12-13T20:41 Run B: p1224-v1 ok -> scheduled 24 Dec 18:00; reviews pending p1208 (16 Dec), p1123 (18 Dec), p1210 (20 Dec), p1202 (23 Dec)",
   "pending": {}
 }

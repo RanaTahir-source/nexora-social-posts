@@ -1,7 +1,7 @@
 {
   "ref": "p1224",
   "version": 1,
-  "status": "review",
+  "status": "scheduled",
   "title": "YouTube Channel SEO: video achhi hai, magar click kyun nahi? (question_hook)",
   "service": "youtube_seo",
   "style": "question_hook",
@@ -24,7 +24,16 @@
     {
       "at": "2026-12-13T08:50:00+05:00",
       "event": "created v1; 13-23 Dec 18:00 slots taken, so next free 18:00 slot"
+    },
+    {
+      "at": "2026-12-13T20:42:00+05:00",
+      "event": "ok v1 (13 Dec 18:14) -> scheduled 24 Dec 18:00 in Metricool"
     }
   ],
-  "metricool": null
+  "metricool": {
+    "facebook": 466364469,
+    "tiktok": 466364486,
+    "youtube": 466364499,
+    "publish_at": "2026-12-24T18:00:00+05:00"
+  }
 }
