@@ -1,0 +1,30 @@
+{
+  "ref": "p1224",
+  "version": 1,
+  "status": "review",
+  "title": "YouTube Channel SEO: video achhi hai, magar click kyun nahi? (question_hook)",
+  "service": "youtube_seo",
+  "style": "question_hook",
+  "publish_at": "2026-12-24T18:00:00+05:00",
+  "publish_at_label": "Jumeraat 24 Dec, shaam 6 baje (ok Jumeraat dopahar 12 baje se pehle chahiye)",
+  "platforms": [
+    "Facebook",
+    "TikTok",
+    "YouTube"
+  ],
+  "caption": "ویڈیو اچھی ہے، مگر کوئی کلک کیوں نہیں کرتا؟ 🎥\nجواب اکثر ویڈیو کے اندر نہیں، اس کے باہر ہوتا ہے: عنوان، تفصیل، تھمب نیل اور چینل کی سیٹنگز۔\nNexora کی ٹیم آپ کے یوٹیوب چینل کا ٹائٹل، ڈسکرپشن، ٹیگز، تھمب نیلز اور چینل سیٹنگز بہتر کرتی ہے۔\nہم ویوز یا سبسکرائبرز کا کوئی وعدہ نہیں کرتے۔ پہلے مفت آڈٹ، پھر فیصلہ آپ کا۔\n\nمفت آڈٹ کے لیے فارم بھریں اور اپنے چینل کا لنک لکھیں 👇\n🌐 https://nexoradsa.org/#contact\n📲 واٹس ایپ: 0345 0383301\n📧 info@nexoradsa.org\n\n#NexoraDigitalServices #YouTubeSEO #YouTubeChannel #Thumbnail #ContentCreator #Bhakkar #Kalurkot #Pakistan",
+  "youtube_title": "Video Achhi Hai, Magar Click Kyun Nahi? YouTube Channel SEO | Nexora",
+  "images": [
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1224/v1/1.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1224/v1/2.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1224/v1/3.png"
+  ],
+  "video": "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1224/v1/short.mp4",
+  "history": [
+    {
+      "at": "2026-12-13T08:50:00+05:00",
+      "event": "created v1; 13-23 Dec 18:00 slots taken, so next free 18:00 slot"
+    }
+  ],
+  "metricool": null
+}
