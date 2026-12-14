@@ -1,7 +1,7 @@
 {
   "ref": "p1225",
   "version": 1,
-  "status": "review",
+  "status": "scheduled",
   "title": "Agentic AI course: kaise shuru karein (3 qadam)",
   "service": "agentic_ai_course",
   "style": "steps",
@@ -24,7 +24,16 @@
     {
       "at": "2026-12-14T08:50:00+05:00",
       "event": "created v1; 14-24 Dec 18:00 slots taken, so next free 18:00 slot"
+    },
+    {
+      "at": "2026-12-14T15:43:00+05:00",
+      "event": "ok v1 (14 Dec 11:57) -> scheduled 25 Dec 18:00 in Metricool"
     }
   ],
-  "metricool": null
+  "metricool": {
+    "facebook": 467444672,
+    "tiktok": 467444707,
+    "youtube": 467444733,
+    "publish_at": "2026-12-25T18:00:00+05:00"
+  }
 }
