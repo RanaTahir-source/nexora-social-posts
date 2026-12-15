@@ -1,11 +1,11 @@
 {
-  "next_rotation": 9,
+  "next_rotation": 11,
   "accounting_exe_ready": false,
   "recent_styles": [
-    "myth_fact",
     "carousel",
     "question_hook",
-    "steps"
+    "steps",
+    "single_poster"
   ],
   "processed": {
     "p1122t-v1": "test (never schedule)",
@@ -59,8 +59,9 @@
     "2026-12-22T18:00": "p1222 (scheduled)",
     "2026-12-23T18:00": "p1202 (review, moved from 12 Dec)",
     "2026-12-24T18:00": "p1224 (scheduled)",
-    "2026-12-25T18:00": "p1225 (scheduled)"
+    "2026-12-25T18:00": "p1225 (scheduled)",
+    "2026-12-26T18:00": "p1226 (review)"
   },
-  "last_run": "2026-12-14T20:41 Run B: no new decisions; reviews pending p1208 (16 Dec), p1123 (18 Dec), p1210 (20 Dec), p1202 (23 Dec)",
+  "last_run": "2026-12-15T08:41 Run A: no new decisions; created p1226 v1 (school_attendance, single_poster, 26 Dec 18:00, review); accounting skipped (exe not ready); backlog all done; reviews pending p1208 (16 Dec), p1123 (18 Dec), p1210 (20 Dec), p1202 (23 Dec), p1226 (26 Dec)",
   "pending": {}
 }

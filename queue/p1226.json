@@ -1,0 +1,28 @@
+{
+  "ref": "p1226",
+  "version": 1,
+  "status": "review",
+  "title": "School attendance: 3 jadeed tareeqe (biometric, chehra, QR)",
+  "service": "school_attendance",
+  "style": "single_poster",
+  "publish_at": "2026-12-26T18:00:00+05:00",
+  "publish_at_label": "Hafta 26 Dec, shaam 6 baje (ok Hafta dopahar 12 baje se pehle chahiye)",
+  "platforms": [
+    "Facebook",
+    "TikTok",
+    "YouTube"
+  ],
+  "caption": "کیا آپ کے اسکول میں حاضری اب بھی رجسٹر اور قلم سے لگتی ہے؟ 🤔\nNexora کی اسکول حاضری میں 3 جدید طریقے:\n☝️ بائیو میٹرک\n🙂 چہرے کی شناخت\n🔳 QR کوڈ اسکین\nبچہ غیر حاضر ہو تو والدین کو واٹس ایپ یا SMS پر پیغام چلا جاتا ہے۔\n\nڈیمو کے لیے ابھی واٹس ایپ کریں 👇\n💬 https://wa.me/923450383301\n🌐 https://nexoradsa.org\n📲 واٹس ایپ: 0345 0383301\n📧 info@nexoradsa.org\n\n#NexoraDigitalServices #SchoolAttendance #SchoolSoftware #Biometric #FaceRecognition #QRCode #Bhakkar #Kalurkot",
+  "youtube_title": "School ki Hazri 3 Tareeqon se: Biometric, Face aur QR Code | Nexora",
+  "images": [
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1226/v1/1.png"
+  ],
+  "video": "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1226/v1/short.mp4",
+  "history": [
+    {
+      "at": "2026-12-15T08:50:00+05:00",
+      "event": "created v1; 15-25 Dec 18:00 slots taken, so next free 18:00 slot"
+    }
+  ],
+  "metricool": null
+}
