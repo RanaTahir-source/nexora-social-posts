@@ -1,12 +1,12 @@
 {
   "ref": "p1226",
   "version": 1,
-  "status": "review",
+  "status": "scheduled",
   "title": "School attendance: 3 jadeed tareeqe (biometric, chehra, QR)",
   "service": "school_attendance",
   "style": "single_poster",
   "publish_at": "2026-12-26T18:00:00+05:00",
-  "publish_at_label": "Hafta 26 Dec, shaam 6 baje (ok Hafta dopahar 12 baje se pehle chahiye)",
+  "publish_at_label": "Hafta 26 Dec, shaam 6 baje",
   "platforms": [
     "Facebook",
     "TikTok",
@@ -22,7 +22,15 @@
     {
       "at": "2026-12-15T08:50:00+05:00",
       "event": "created v1; 15-25 Dec 18:00 slots taken, so next free 18:00 slot"
+    },
+    {
+      "at": "2026-12-15T15:42:00+05:00",
+      "event": "v1 ok (15 Dec 13:31 PKT) -> scheduled 26 Dec 18:00 on FB/TikTok/YouTube"
     }
   ],
-  "metricool": null
+  "metricool": {
+    "facebook": 469218741,
+    "tiktok": 469218757,
+    "youtube": 469218784
+  }
 }
