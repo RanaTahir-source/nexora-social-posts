@@ -62,6 +62,6 @@
     "2026-12-25T18:00": "p1225 (scheduled)",
     "2026-12-26T18:00": "p1226 (review)"
   },
-  "last_run": "2026-12-15T08:41 Run A: no new decisions; created p1226 v1 (school_attendance, single_poster, 26 Dec 18:00, review); accounting skipped (exe not ready); backlog all done; reviews pending p1208 (16 Dec), p1123 (18 Dec), p1210 (20 Dec), p1202 (23 Dec), p1226 (26 Dec)",
+  "last_run": "2026-12-15T10:41 Run B: no new decisions; reviews pending p1208 (16 Dec), p1123 (18 Dec), p1210 (20 Dec), p1202 (23 Dec), p1226 (26 Dec)",
   "pending": {}
 }
