@@ -1,11 +1,11 @@
 {
-  "next_rotation": 11,
+  "next_rotation": 0,
   "accounting_exe_ready": false,
   "recent_styles": [
-    "carousel",
     "question_hook",
     "steps",
-    "single_poster"
+    "single_poster",
+    "myth_fact"
   ],
   "processed": {
     "p1122t-v1": "test (never schedule)",
@@ -61,8 +61,9 @@
     "2026-12-23T18:00": "p1202 (review, moved from 12 Dec)",
     "2026-12-24T18:00": "p1224 (scheduled)",
     "2026-12-25T18:00": "p1225 (scheduled)",
-    "2026-12-26T18:00": "p1226 (scheduled)"
+    "2026-12-26T18:00": "p1226 (scheduled)",
+    "2026-12-27T18:00": "p1227 (review)"
   },
-  "last_run": "2026-12-15T20:41 Run B: no new decisions; reviews pending p1208 (16 Dec, ok needed by 12:00), p1123 (18 Dec), p1210 (20 Dec), p1202 (23 Dec)",
+  "last_run": "2026-12-16T08:41 Run A: no new decisions; created p1227 v1 all_services myth_fact (review, 27 Dec 18:00); reviews pending p1208 (16 Dec, ok needed by 12:00), p1123 (18 Dec), p1210 (20 Dec), p1202 (23 Dec), p1227 (27 Dec)",
   "pending": {}
 }
