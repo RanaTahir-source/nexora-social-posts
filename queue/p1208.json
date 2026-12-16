@@ -5,8 +5,8 @@
   "title": "School attendance: 4 nishaniyan ke aap ke school ko digital hazri chahiye (checklist)",
   "service": "school_attendance",
   "style": "checklist",
-  "publish_at": "2026-12-16T18:00:00+05:00",
-  "publish_at_label": "Budh 16 Dec, shaam 6 baje (ok Budh dopahar 12 baje se pehle chahiye)",
+  "publish_at": "2026-12-28T18:00:00+05:00",
+  "publish_at_label": "Peer 28 Dec, shaam 6 baje",
   "platforms": [
     "Facebook",
     "TikTok",
@@ -28,6 +28,11 @@
     {
       "at": "2026-12-08T15:42:00+05:00",
       "event": "no ok 6h before 8 Dec 18:00; moved to next free 18:00 slot (16 Dec)"
+    },
+    {
+      "at": "2026-12-16T15:50:00+05:00",
+      "event": "no ok yet; 16 Dec 18:00 is less than 6 h away, moved to next free 18:00 slot (17-27 Dec booked)",
+      "old_publish_at": "2026-12-16T18:00:00+05:00"
     }
   ],
   "metricool": null

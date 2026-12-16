@@ -28,7 +28,8 @@
     "p1222-v1": "ok -> scheduled 22 Dec 18:00 (FB 464867603, TikTok 464867613, YouTube 464867624)",
     "p1224-v1": "ok -> scheduled 24 Dec 18:00 (FB 466364469, TikTok 466364486, YouTube 466364499)",
     "p1225-v1": "ok -> scheduled 25 Dec 18:00 (FB 467444672, TikTok 467444707, YouTube 467444733)",
-    "p1226-v1": "ok -> scheduled 26 Dec 18:00 (FB 469218741, TikTok 469218757, YouTube 469218784)"
+    "p1226-v1": "ok -> scheduled 26 Dec 18:00 (FB 469218741, TikTok 469218757, YouTube 469218784)",
+    "p1227-v1": "change 'slides + voice over, ghalatfehmi khatam, SEO aur services ke faiday' -> v2 pushed 16 Dec 15:50 (3 slides, ElevenLabs voice-over), review"
   },
   "backlog_done": [
     "p1123r: skipped (Mon 23 Nov 11:00 too close for a 6h ok; old version stands)",
@@ -51,7 +52,6 @@
     "2026-12-13T18:00": "p1213 (scheduled)",
     "2026-12-14T18:00": "p1207 (scheduled)",
     "2026-12-15T18:00": "p1215 (scheduled)",
-    "2026-12-16T18:00": "p1208 (review, moved from 8 Dec)",
     "2026-12-17T18:00": "p1217 (scheduled)",
     "2026-12-18T18:00": "p1123 (review, moved from 9 Dec)",
     "2026-12-19T18:00": "p1219 (scheduled)",
@@ -62,8 +62,9 @@
     "2026-12-24T18:00": "p1224 (scheduled)",
     "2026-12-25T18:00": "p1225 (scheduled)",
     "2026-12-26T18:00": "p1226 (scheduled)",
-    "2026-12-27T18:00": "p1227 (review)"
+    "2026-12-27T18:00": "p1227 (review v2)",
+    "2026-12-28T18:00": "p1208 (review, moved from 16 Dec)"
   },
-  "last_run": "2026-12-16T11:41 Run B: no new decisions; reviews pending p1208 (16 Dec 18:00, ok needed by 12:00), p1123 (18 Dec), p1210 (20 Dec), p1202 (23 Dec), p1227 (27 Dec)",
+  "last_run": "2026-12-16T15:41 Run B: p1227 v1 change -> v2 pushed (review); p1208 moved to 28 Dec 18:00; reviews pending p1123 (18 Dec), p1210 (20 Dec), p1202 (23 Dec), p1227 v2 (27 Dec), p1208 (28 Dec)",
   "pending": {}
 }

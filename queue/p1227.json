@@ -1,10 +1,10 @@
 {
   "ref": "p1227",
-  "version": 1,
+  "version": 2,
   "status": "review",
-  "title": "Nexora ki tamam services: 3 ghalat fehmiyan aur haqeeqat (myth/fact)",
+  "title": "SEO aur Nexora ki services ke faiday (voice-over ke sath slides)",
   "service": "all_services",
-  "style": "myth_fact",
+  "style": "carousel",
   "publish_at": "2026-12-27T18:00:00+05:00",
   "publish_at_label": "Itwar 27 Dec, shaam 6 baje",
   "platforms": [
@@ -12,17 +12,22 @@
     "TikTok",
     "YouTube"
   ],
-  "caption": "کیا آپ بھی سمجھتے ہیں کہ Nexora صرف ویب سائٹ بناتا ہے؟ 🤔\n3 غلط فہمیاں، اور ان کی حقیقت 👇\n❌ Nexora صرف ویب سائٹ بناتا ہے۔ ✅ ویب سائٹ SEO، ویب سائٹ اور سافٹ ویئر، موبائل ایپس، واٹس ایپ AI ایجنٹ، سوشل میڈیا اور اشتہارات، فیس بک پیج آپٹیمائزیشن، یوٹیوب چینل SEO، اسکول سافٹ ویئر اور 7 دن کا ایجنٹک AI کورس۔\n❌ آڈٹ کے لیے پہلے پیسے دینے پڑتے ہیں۔ ✅ ویب سائٹ کا آڈٹ مفت ہے: فارم بھریں، نتیجہ ای میل یا واٹس ایپ پر۔\n❌ آڈٹ کے بعد کام کروانا لازمی ہے۔ ✅ پہلے مفت آڈٹ، پھر فیصلہ آپ کا۔\n\nآج ہی مفت آڈٹ کا فارم بھریں 👇\n📝 https://nexoradsa.org/#contact\n🌐 https://nexoradsa.org\n📲 واٹس ایپ: 0345 0383301\n📧 info@nexoradsa.org\n\n#NexoraDigitalServices #FreeAudit #SEO #WebsiteDesign #AIAgent #SocialMedia #Bhakkar #Kalurkot",
-  "youtube_title": "Nexora ke baare mein 3 Ghalat Fehmiyan | Free Audit, phir faisla aap ka",
+  "caption": "SEO کا فائدہ کیا ہے؟ 🤔\nSEO سے آپ کی ویب سائٹ گوگل پر ڈھونڈنے والوں کے لیے بہتر بنتی ہے: On-Page، Technical اور Off-Page SEO۔\nسچی بات: رینکنگ یا ٹریفک کی کوئی گارنٹی نہیں۔\nNexora کی سروسز: ویب سائٹ، سافٹ ویئر اور ایپس، واٹس ایپ AI ایجنٹ، سوشل میڈیا اور اشتہارات، فیس بک پیج آپٹیمائزیشن، یوٹیوب چینل SEO، اسکول سافٹ ویئر اور 7 دن کا ایجنٹک AI کورس۔\nپہلے مفت آڈٹ، پھر فیصلہ آپ کا۔\n\nآج ہی مفت آڈٹ کا فارم بھریں 👇\n📝 https://nexoradsa.org/#contact\n🌐 https://nexoradsa.org\n📲 واٹس ایپ: 0345 0383301\n📧 info@nexoradsa.org\n\n#NexoraDigitalServices #SEO #FreeAudit #WebsiteDesign #AIAgent #SocialMedia #Bhakkar #Kalurkot",
+  "youtube_title": "SEO ka faida kya hai? Nexora ki services | Pehle muft audit, phir faisla aap ka",
   "images": [
-    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1227/v1/1.png",
-    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1227/v1/2.png"
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1227/v2/1.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1227/v2/2.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1227/v2/3.png"
   ],
-  "video": "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1227/v1/short.mp4",
+  "video": "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p1227/v2/short.mp4",
   "history": [
     {
       "at": "2026-12-16T08:50:00+05:00",
       "event": "created v1; 16-26 Dec 18:00 slots taken, so next free 18:00 slot"
+    },
+    {
+      "at": "2026-12-16T15:50:00+05:00",
+      "event": "v2: Rana's change applied ('in photos ki slide bnain, voice over, ghalatfehmi khatam, SEO aur Nexora services ke faiday'): myth/fact hata diya; 3 slides (SEO ka faida, services ke faiday, shuru kaise karein) + Urdu voice-over ElevenLabs (voice Poiison, ek clip har slide) short.mp4 65 s. Publish 27 Dec 18:00; ok 27 Dec 12:00 se pehle chahiye."
     }
   ],
   "metricool": null
