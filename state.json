@@ -64,6 +64,6 @@
     "2026-12-26T18:00": "p1226 (scheduled)",
     "2026-12-27T18:00": "p1227 (review)"
   },
-  "last_run": "2026-12-16T10:41 Run B: no new decisions; reviews pending p1208 (16 Dec 18:00, ok needed by 12:00), p1123 (18 Dec), p1210 (20 Dec), p1202 (23 Dec), p1227 (27 Dec)",
+  "last_run": "2026-12-16T11:41 Run B: no new decisions; reviews pending p1208 (16 Dec 18:00, ok needed by 12:00), p1123 (18 Dec), p1210 (20 Dec), p1202 (23 Dec), p1227 (27 Dec)",
   "pending": {}
 }
