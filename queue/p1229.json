@@ -1,7 +1,7 @@
 {
   "ref": "p1229",
   "version": 1,
-  "status": "review",
+  "status": "scheduled",
   "title": "School Software: fee aur hisab, pehle / ab",
   "service": "school_software",
   "style": "problem_solution",
@@ -24,7 +24,15 @@
     {
       "at": "2026-12-17T08:50:00+05:00",
       "event": "created v1; 17-28 Dec 18:00 slots taken, so next free 18:00 slot (29 Dec). ok 29 Dec 12:00 se pehle chahiye."
+    },
+    {
+      "at": "2026-12-17T10:43:00+05:00",
+      "event": "v1 ok (17 Dec 09:21 PKT) -> scheduled 29 Dec 18:00 on Facebook, TikTok, YouTube; confirmed with getScheduledPosts"
     }
   ],
-  "metricool": null
+  "metricool": {
+    "facebook": 472303318,
+    "tiktok": 472303337,
+    "youtube": 472303350
+  }
 }
