@@ -69,6 +69,6 @@
     "2026-12-30T18:00": "p1230 (review)",
     "2026-12-31T18:00": "p1123 (review, moved from 18 Dec)"
   },
-  "last_run": "2026-12-18T15:41 Run B: no new decisions; p1123 still review, 18 Dec 18:00 under 6h away -> moved to 31 Dec 18:00; reviews pending p1210 (20 Dec), p1202 (23 Dec), p1208 (28 Dec), p1230 (30 Dec), p1123 (31 Dec)",
+  "last_run": "2026-12-18T20:41 Run B: no new decisions; reviews pending p1210 (20 Dec, ok needed by 20 Dec 12:00), p1202 (23 Dec), p1208 (28 Dec), p1230 (30 Dec), p1123 (31 Dec)",
   "pending": {}
 }
