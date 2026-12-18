@@ -69,6 +69,6 @@
     "2026-12-29T18:00": "p1229 (scheduled)",
     "2026-12-30T18:00": "p1230 (review)"
   },
-  "last_run": "2026-12-18T08:41 Run A: no new decisions; created p1230 v1 seo_free_audit checklist (review, 30 Dec 18:00); backlog all done; reviews pending p1123 (18 Dec), p1210 (20 Dec), p1202 (23 Dec), p1208 (28 Dec), p1230 (30 Dec)",
+  "last_run": "2026-12-18T10:41 Run B: no new decisions; p1123 still review (18 Dec 18:00, 7h+ away, no move yet); reviews pending p1123, p1210 (20 Dec), p1202 (23 Dec), p1208 (28 Dec), p1230 (30 Dec)",
   "pending": {}
 }
