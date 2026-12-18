@@ -5,8 +5,8 @@
   "title": "School Software: 3 ahem sawal (FAQ)",
   "service": "school_software",
   "style": "faq",
-  "publish_at": "2026-12-18T18:00:00+05:00",
-  "publish_at_label": "Jumma 18 Dec, shaam 6 baje (ok Jumma dopahar 12 baje se pehle chahiye)",
+  "publish_at": "2026-12-31T18:00:00+05:00",
+  "publish_at_label": "Jumeraat 31 Dec, shaam 6 baje (ok Jumeraat dopahar 12 baje se pehle chahiye)",
   "platforms": [
     "Facebook",
     "TikTok",
@@ -46,6 +46,11 @@
       "at": "2026-12-09T15:41:00+05:00",
       "event": "no ok yet; 9 Dec 18:00 is less than 6 h away, moved to next free 18:00 slot (10-17 Dec booked)",
       "old_publish_at": "2026-12-09T18:00:00+05:00"
+    },
+    {
+      "at": "2026-12-18T15:41:00+05:00",
+      "event": "no ok yet; 18 Dec 18:00 is less than 6 h away, moved to next free 18:00 slot (19-30 Dec booked)",
+      "old_publish_at": "2026-12-18T18:00:00+05:00"
     }
   ],
   "metricool": null
