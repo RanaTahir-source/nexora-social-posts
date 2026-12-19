@@ -1,0 +1,30 @@
+{
+  "ref": "p0101",
+  "version": 1,
+  "status": "review",
+  "title": "WhatsApp AI agent: 3 sawal, saaf jawab",
+  "service": "ai_agents",
+  "style": "faq",
+  "publish_at": "2027-01-01T18:00:00+05:00",
+  "publish_at_label": "Jumma 1 Jan, shaam 6 baje",
+  "platforms": [
+    "Facebook",
+    "TikTok",
+    "YouTube"
+  ],
+  "caption": "واٹس ایپ AI ایجنٹ کے بارے میں 3 عام سوال، اور ہمارے صاف جواب 👇\n❓ یہ ایجنٹ کرتا کیا ہے؟\nواٹس ایپ پر آپ کے گاہکوں کے سوالوں کے جواب دیتا ہے اور اُن سے آرڈر لیتا ہے۔\n❓ کیا پہلے دیکھ سکتے ہیں؟\nجی ہاں، ہوٹل، ریسٹورنٹ اور پیزا شاپ کے آرڈر ایجنٹ کا ڈیمو تیار ہے۔\n❓ اگر بات ایجنٹ کے بس کی نہ ہو تو؟\nجہاں انسان کی ضرورت ہو، ایجنٹ آپ کی ٹیم کو بتا دیتا ہے۔\n\nڈیمو دیکھنے کے لیے ابھی واٹس ایپ کریں 👇\n💬 https://wa.me/923450383301\n🌐 https://nexoradsa.org\n📲 واٹس ایپ: 0345 0383301\n📧 info@nexoradsa.org\n\n#NexoraDigitalServices #WhatsAppAIAgent #AIAgent #SmallBusiness #Restaurant #Bhakkar #Kalurkot #Pakistan",
+  "youtube_title": "WhatsApp AI Agent: 3 Sawal, Saaf Jawab | Nexora Digital Services",
+  "images": [
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p0101/v1/1.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p0101/v1/2.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p0101/v1/3.png"
+  ],
+  "video": "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p0101/v1/short.mp4",
+  "history": [
+    {
+      "at": "2026-12-19T08:50:00+05:00",
+      "event": "created v1; 19-31 Dec 18:00 slots taken, so next free 18:00 slot (1 Jan). ok 1 Jan 12:00 se pehle chahiye."
+    }
+  ],
+  "metricool": null
+}

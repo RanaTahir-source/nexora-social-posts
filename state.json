@@ -1,11 +1,11 @@
 {
-  "next_rotation": 2,
+  "next_rotation": 3,
   "accounting_exe_ready": false,
   "recent_styles": [
-    "single_poster",
     "myth_fact",
     "problem_solution",
-    "checklist"
+    "checklist",
+    "faq"
   ],
   "processed": {
     "p1122t-v1": "test (never schedule)",
@@ -67,8 +67,9 @@
     "2026-12-28T18:00": "p1208 (review, moved from 16 Dec)",
     "2026-12-29T18:00": "p1229 (scheduled)",
     "2026-12-30T18:00": "p1230 (review)",
-    "2026-12-31T18:00": "p1123 (review, moved from 18 Dec)"
+    "2026-12-31T18:00": "p1123 (review, moved from 18 Dec)",
+    "2027-01-01T18:00": "p0101 (review)"
   },
-  "last_run": "2026-12-18T20:41 Run B: no new decisions; reviews pending p1210 (20 Dec, ok needed by 20 Dec 12:00), p1202 (23 Dec), p1208 (28 Dec), p1230 (30 Dec), p1123 (31 Dec)",
+  "last_run": "2026-12-19T08:41 Run A: Run B no new decisions; p0101 v1 ai_agents faq (review, 1 Jan 18:00); backlog empty; reviews pending p1210 (20 Dec, ok needed by 20 Dec 12:00), p1202 (23 Dec), p1208 (28 Dec), p1230 (30 Dec), p1123 (31 Dec), p0101 (1 Jan)",
   "pending": {}
 }
