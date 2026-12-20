@@ -1,0 +1,30 @@
+{
+  "ref": "p0102",
+  "version": 1,
+  "status": "review",
+  "title": "Website/Software/App: aap ke kaam ke liye kaun si? (question_hook)",
+  "service": "web_software_apps",
+  "style": "question_hook",
+  "publish_at": "2027-01-02T18:00:00+05:00",
+  "publish_at_label": "Hafta 2 Jan, shaam 6 baje (ok Hafta dopahar 12 baje se pehle chahiye)",
+  "platforms": [
+    "Facebook",
+    "TikTok",
+    "YouTube"
+  ],
+  "caption": "ویب سائٹ، سافٹ ویئر یا موبائل ایپ: آپ کے کام کے لیے کون سی ٹھیک ہے؟ 🤔\nجواب آپ کے کام میں ہے:\n🌐 ویب سائٹ: لوگ آپ کو انٹرنیٹ پر ڈھونڈیں اور رابطہ کریں\n💻 سافٹ ویئر: روز کا حساب کتاب اور ریکارڈ کمپیوٹر پر\n📱 موبائل ایپ: گاہک یا آپ کی ٹیم موبائل سے استعمال کرے\n⚙️ آٹومیشن: جو کام روز ہاتھ سے بار بار ہوتا ہے، خود ہو جائے\nNexora یہ سب خود بناتی ہے: ویب سائٹ، ہر قسم کا سافٹ ویئر، موبائل ایپس، گیمز اور آٹومیشن۔ ہمارے اپنے بنائے ہوئے: Nexora School Software (گوگل پلے پر)، Nexora Accounting اور واٹس ایپ AI ایجنٹ۔\n\nمشورے کے لیے ابھی واٹس ایپ کریں 👇\n💬 https://wa.me/923450383301\n🌐 https://nexoradsa.org\n📲 واٹس ایپ: 0345 0383301\n📧 info@nexoradsa.org\n\n#NexoraDigitalServices #WebDevelopment #SoftwareDevelopment #MobileApps #Automation #Bhakkar #Kalurkot #Pakistan",
+  "youtube_title": "Website, Software ya Mobile App? Aap ke Kaam ke Liye Kaun Si | Nexora",
+  "images": [
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p0102/v1/1.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p0102/v1/2.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p0102/v1/3.png"
+  ],
+  "video": "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p0102/v1/short.mp4",
+  "history": [
+    {
+      "at": "2026-12-20T08:50:00+05:00",
+      "event": "created v1; 20 Dec - 1 Jan 18:00 slots taken, so next free 18:00 slot (2 Jan). ok 2 Jan 12:00 se pehle chahiye."
+    }
+  ],
+  "metricool": null
+}
