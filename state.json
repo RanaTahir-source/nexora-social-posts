@@ -71,6 +71,6 @@
     "2027-01-01T18:00": "p0101 (review)",
     "2027-01-02T18:00": "p0102 (review)"
   },
-  "last_run": "2026-12-20T10:41 Run B: no new decisions; p1210 (20 Dec 18:00) still in review, ok needed by 12:00; last decision 17 Dec 09:21",
+  "last_run": "2026-12-20T11:41 Run B: no new decisions; p1210 (20 Dec 18:00) still in review, ok needed by 12:00 (else moved at 15:41 run); last decision 17 Dec 09:21",
   "pending": {}
 }
