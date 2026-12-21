@@ -74,6 +74,6 @@
     "2027-01-02T18:00": "p0102 (scheduled)",
     "2027-01-03T18:00": "p1210 (review, moved from 20 Dec)"
   },
-  "last_run": "2026-12-21T15:41 Run B: 3 oks (p1230, p0101, p0102) scheduled; 4 posts still in review (p1202 ok needed by 23 Dec 12:00)",
+  "last_run": "2026-12-21T20:41 Run B: no new decisions; 4 posts still in review (p1202 ok needed by 23 Dec 12:00, p1208, p1123, p1210)",
   "pending": {}
 }
