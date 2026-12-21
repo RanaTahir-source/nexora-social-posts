@@ -1,7 +1,7 @@
 {
   "ref": "p0102",
   "version": 1,
-  "status": "review",
+  "status": "scheduled",
   "title": "Website/Software/App: aap ke kaam ke liye kaun si? (question_hook)",
   "service": "web_software_apps",
   "style": "question_hook",
@@ -24,7 +24,15 @@
     {
       "at": "2026-12-20T08:50:00+05:00",
       "event": "created v1; 20 Dec - 1 Jan 18:00 slots taken, so next free 18:00 slot (2 Jan). ok 2 Jan 12:00 se pehle chahiye."
+    },
+    {
+      "at": "2026-12-21T15:44:00+05:00",
+      "event": "v1 ok (21 Dec 14:42 PKT) -> scheduled 2 Jan 18:00 on Facebook, TikTok, YouTube; confirmed with getScheduledPosts"
     }
   ],
-  "metricool": null
+  "metricool": {
+    "facebook": 478276242,
+    "tiktok": 478276272,
+    "youtube": 478276283
+  }
 }

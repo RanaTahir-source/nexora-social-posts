@@ -1,7 +1,7 @@
 {
   "ref": "p0101",
   "version": 1,
-  "status": "review",
+  "status": "scheduled",
   "title": "WhatsApp AI agent: 3 sawal, saaf jawab",
   "service": "ai_agents",
   "style": "faq",
@@ -24,7 +24,15 @@
     {
       "at": "2026-12-19T08:50:00+05:00",
       "event": "created v1; 19-31 Dec 18:00 slots taken, so next free 18:00 slot (1 Jan). ok 1 Jan 12:00 se pehle chahiye."
+    },
+    {
+      "at": "2026-12-21T15:44:00+05:00",
+      "event": "v1 ok (21 Dec 14:42 PKT) -> scheduled 1 Jan 18:00 on Facebook, TikTok, YouTube; confirmed with getScheduledPosts"
     }
   ],
-  "metricool": null
+  "metricool": {
+    "facebook": 478275618,
+    "tiktok": 478275641,
+    "youtube": 478275665
+  }
 }

@@ -1,7 +1,7 @@
 {
   "ref": "p1230",
   "version": 1,
-  "status": "review",
+  "status": "scheduled",
   "title": "Free website audit: 5 nishaniyan",
   "service": "seo_free_audit",
   "style": "checklist",
@@ -24,7 +24,15 @@
     {
       "at": "2026-12-18T08:50:00+05:00",
       "event": "created v1; 18-29 Dec 18:00 slots taken, so next free 18:00 slot (30 Dec). ok 30 Dec 12:00 se pehle chahiye."
+    },
+    {
+      "at": "2026-12-21T15:44:00+05:00",
+      "event": "v1 ok (21 Dec 14:40 PKT) -> scheduled 30 Dec 18:00 on Facebook, TikTok, YouTube; confirmed with getScheduledPosts"
     }
   ],
-  "metricool": null
+  "metricool": {
+    "facebook": 478275170,
+    "tiktok": 478275186,
+    "youtube": 478275202
+  }
 }
