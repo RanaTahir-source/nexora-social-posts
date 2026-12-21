@@ -71,6 +71,6 @@
     "2027-01-02T18:00": "p0102 (review)",
     "2027-01-03T18:00": "p1210 (review, moved from 20 Dec)"
   },
-  "last_run": "2026-12-21T08:41 Run A: no new decisions (last 17 Dec 09:21, 4+ days); 7 posts waiting in review (p1202 ok needed by 23 Dec 12:00); no new post made this run because the review queue is blocked (Railway services all SUCCESS; likely Rana's 24h WhatsApp window closed or no reply); backlog all done/expired",
+  "last_run": "2026-12-21T10:41 Run B: no new decisions (last 17 Dec 09:21, 4+ days); 7 posts waiting in review, none within 6h (p1202 ok needed by 23 Dec 12:00)",
   "pending": {}
 }
