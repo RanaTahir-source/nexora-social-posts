@@ -1,0 +1,30 @@
+{
+  "ref": "p0104",
+  "version": 1,
+  "status": "review",
+  "title": "Facebook Page: 3 ghalat fehmiyan (myth_fact)",
+  "service": "fb_page_optimization",
+  "style": "myth_fact",
+  "publish_at": "2027-01-04T18:00:00+05:00",
+  "publish_at_label": "Peer 4 Jan, shaam 6 baje (ok Peer dopahar 12 baje se pehle chahiye)",
+  "platforms": [
+    "Facebook",
+    "TikTok",
+    "YouTube"
+  ],
+  "caption": "فیس بک پیج بنا لیا، تو کیا بس اتنا کافی ہے؟ 🤔\n3 عام غلط فہمیاں:\n❌ پیج بنا لیا، بس کافی ہے ✅ About، بٹن، کور اور پوسٹس مل کر گاہک کو پوری بات بتاتے ہیں\n❌ بٹن اور کور سے کیا فرق پڑتا ہے؟ ✅ صحیح بٹن ہو تو گاہک ایک ٹچ میں واٹس ایپ یا کال کر سکتا ہے\n❌ کمی خود پتا نہیں چلتی ✅ Nexora کی ٹیم آپ کا پیج خود دیکھ کر بتاتی ہے کہ About، کال ٹو ایکشن بٹن، کور اور پوسٹس میں کیا بدلنا ہے\n\nمفت آڈٹ فارم میں اپنے پیج کا لنک بھیجیں 👇\n📝 https://nexoradsa.org/#contact\n🌐 https://nexoradsa.org\n📲 واٹس ایپ: 0345 0383301\n📧 info@nexoradsa.org\n\n#NexoraDigitalServices #FacebookPage #PageOptimization #SocialMedia #SmallBusiness #Bhakkar #Kalurkot #Pakistan",
+  "youtube_title": "Facebook Page ki 3 Ghalat Fehmiyan | Page Optimization | Nexora",
+  "images": [
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p0104/v1/1.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p0104/v1/2.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p0104/v1/3.png"
+  ],
+  "video": "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p0104/v1/short.mp4",
+  "history": [
+    {
+      "at": "2026-12-22T08:55:00+05:00",
+      "event": "created v1; 22 Dec - 3 Jan 18:00 slots taken, so next free 18:00 slot (4 Jan). ok 4 Jan 12:00 se pehle chahiye."
+    }
+  ],
+  "metricool": null
+}
