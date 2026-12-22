@@ -1,7 +1,7 @@
 {
   "ref": "p0104",
   "version": 1,
-  "status": "review",
+  "status": "scheduled",
   "title": "Facebook Page: 3 ghalat fehmiyan (myth_fact)",
   "service": "fb_page_optimization",
   "style": "myth_fact",
@@ -24,7 +24,15 @@
     {
       "at": "2026-12-22T08:55:00+05:00",
       "event": "created v1; 22 Dec - 3 Jan 18:00 slots taken, so next free 18:00 slot (4 Jan). ok 4 Jan 12:00 se pehle chahiye."
+    },
+    {
+      "at": "2026-12-22T11:43:00+05:00",
+      "event": "v1 ok (22 Dec 11:27 PKT) -> scheduled 4 Jan 18:00 on Facebook, TikTok, YouTube; confirmed with getScheduledPosts"
     }
   ],
-  "metricool": null
+  "metricool": {
+    "facebook": 479891095,
+    "tiktok": 479891120,
+    "youtube": 479891129
+  }
 }
