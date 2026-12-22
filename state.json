@@ -76,6 +76,6 @@
     "2027-01-03T18:00": "p1210 (review, moved from 20 Dec)",
     "2027-01-04T18:00": "p0104 (scheduled)"
   },
-  "last_run": "2026-12-22T11:41 Run B: p0104 ok -> scheduled",
+  "last_run": "2026-12-22T15:41 Run B: no new decisions",
   "pending": {}
 }
