@@ -1,0 +1,30 @@
+{
+  "ref": "p0105",
+  "version": 1,
+  "status": "review",
+  "title": "Walidain ka WhatsApp AI agent: 3 qadam mein shuru (steps)",
+  "service": "school_parent_agent",
+  "style": "steps",
+  "publish_at": "2027-01-05T18:00:00+05:00",
+  "publish_at_label": "Mangal 5 Jan, shaam 6 baje (ok Mangal dopahar 12 baje se pehle chahiye)",
+  "platforms": [
+    "Facebook",
+    "TikTok",
+    "YouTube"
+  ],
+  "caption": "والدین کے سوالوں کا جواب واٹس ایپ پر، خود بخود! 📱\nفیس کتنی باقی ہے؟ آج حاضری لگی؟ اسکول کا وقت کیا ہے؟\nNexora کا واٹس ایپ AI ایجنٹ شروع کرنے کے 3 قدم:\n1️⃣ واٹس ایپ پر ڈیمو مانگیں\n2️⃣ ڈیمو میں دیکھیں: فیس بیلنس، حاضری، اسکول ٹائمنگ اور بچے کی پروگریس کے جواب، اور شکایت ٹیکسٹ یا وائس میسج سے\n3️⃣ فیصلہ آپ کا: یہ ایجنٹ ضرورت کے مطابق (آن ڈیمانڈ) لگایا جاتا ہے اور اس کے الگ چارجز ہیں\n\nڈیمو کے لیے ابھی واٹس ایپ کریں 👇\n🌐 https://nexoradsa.org\n📲 واٹس ایپ: 0345 0383301\n📧 info@nexoradsa.org\n\n#NexoraDigitalServices #SchoolSoftware #WhatsAppAgent #Parents #SchoolManagement #Bhakkar #Kalurkot #Pakistan",
+  "youtube_title": "Walidain ke Sawalon ka Jawab WhatsApp par | School AI Agent | Nexora",
+  "images": [
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p0105/v1/1.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p0105/v1/2.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p0105/v1/3.png"
+  ],
+  "video": "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p0105/v1/short.mp4",
+  "history": [
+    {
+      "at": "2026-12-23T08:50:00+05:00",
+      "event": "created v1; 23 Dec - 4 Jan 18:00 slots taken, so next free 18:00 slot (5 Jan). ok 5 Jan 12:00 se pehle chahiye."
+    }
+  ],
+  "metricool": null
+}
