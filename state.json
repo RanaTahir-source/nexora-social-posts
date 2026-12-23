@@ -77,6 +77,6 @@
     "2027-01-05T18:00": "p0105 (review)",
     "2027-01-06T18:00": "p1202 (review, moved from 23 Dec)"
   },
-  "last_run": "2026-12-23T15:41 Run B: no new decisions; p1202 moved to 6 Jan 18:00 (no ok in time)",
+  "last_run": "2026-12-23T20:41 Run B: no new decisions (in review: p1208 28 Dec, p1123 31 Dec, p1210 3 Jan, p0105 5 Jan, p1202 6 Jan; nearest ok needed before 28 Dec 12:00)",
   "pending": {}
 }
