@@ -77,6 +77,6 @@
     "2027-01-04T18:00": "p0104 (scheduled)",
     "2027-01-05T18:00": "p0105 (review)"
   },
-  "last_run": "2026-12-23T08:41 Run A: p0105 v1 school_parent_agent steps (review, 5 Jan 18:00); no new decisions; backlog already finished",
+  "last_run": "2026-12-23T10:41 Run B: no new decisions (p1202 still in review for 23 Dec 18:00; ok needed before 12:00)",
   "pending": {}
 }
