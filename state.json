@@ -1,11 +1,11 @@
 {
-  "next_rotation": 6,
+  "next_rotation": 7,
   "accounting_exe_ready": false,
   "recent_styles": [
-    "faq",
     "question_hook",
     "myth_fact",
-    "steps"
+    "steps",
+    "tip"
   ],
   "processed": {
     "p1122t-v1": "test (never schedule)",
@@ -75,8 +75,9 @@
     "2027-01-03T18:00": "p1210 (review, moved from 20 Dec)",
     "2027-01-04T18:00": "p0104 (scheduled)",
     "2027-01-05T18:00": "p0105 (review)",
-    "2027-01-06T18:00": "p1202 (review, moved from 23 Dec)"
+    "2027-01-06T18:00": "p1202 (review, moved from 23 Dec)",
+    "2027-01-07T18:00": "p0107 (review)"
   },
-  "last_run": "2026-12-23T20:41 Run B: no new decisions (in review: p1208 28 Dec, p1123 31 Dec, p1210 3 Jan, p0105 5 Jan, p1202 6 Jan; nearest ok needed before 28 Dec 12:00)",
+  "last_run": "2026-12-24T08:41 Run A: p0107 v1 social_media_ads tip (review, 7 Jan 18:00); Run B: no new decisions (in review: p1208 28 Dec, p1123 31 Dec, p1210 3 Jan, p0105 5 Jan, p1202 6 Jan, p0107 7 Jan; nearest ok needed before 28 Dec 12:00); backlog: nothing left (all dates passed)",
   "pending": {}
 }
