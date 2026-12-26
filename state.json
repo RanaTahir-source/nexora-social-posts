@@ -80,6 +80,6 @@
     "2027-01-08T18:00": "p0108 (review)",
     "2027-01-09T18:00": "p0109 (review)"
   },
-  "last_run": "2026-12-26T15:41 Run B: no new decisions (in review: p1208 28 Dec, p1123 31 Dec, p1210 3 Jan, p0105 5 Jan, p1202 6 Jan, p0107 7 Jan, p0108 8 Jan, p0109 9 Jan; nearest ok needed before 28 Dec 12:00; last decision from agent 22 Dec)",
+  "last_run": "2026-12-26T20:41 Run B: no new decisions (in review: p1208 28 Dec, p1123 31 Dec, p1210 3 Jan, p0105 5 Jan, p1202 6 Jan, p0107 7 Jan, p0108 8 Jan, p0109 9 Jan; nearest ok needed before 28 Dec 12:00; last decision from agent 22 Dec)",
   "pending": {}
 }
