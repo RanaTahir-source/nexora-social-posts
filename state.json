@@ -1,11 +1,11 @@
 {
-  "next_rotation": 9,
+  "next_rotation": 11,
   "accounting_exe_ready": false,
   "recent_styles": [
-    "steps",
     "tip",
     "checklist",
-    "faq"
+    "faq",
+    "myth_fact"
   ],
   "processed": {
     "p1122t-v1": "test (never schedule)",
@@ -78,8 +78,9 @@
     "2027-01-06T18:00": "p1202 (review, moved from 23 Dec)",
     "2027-01-07T18:00": "p0107 (review)",
     "2027-01-08T18:00": "p0108 (review)",
-    "2027-01-09T18:00": "p0109 (review)"
+    "2027-01-09T18:00": "p0109 (review)",
+    "2027-01-10T18:00": "p0110 (review)"
   },
-  "last_run": "2026-12-26T20:41 Run B: no new decisions (in review: p1208 28 Dec, p1123 31 Dec, p1210 3 Jan, p0105 5 Jan, p1202 6 Jan, p0107 7 Jan, p0108 8 Jan, p0109 9 Jan; nearest ok needed before 28 Dec 12:00; last decision from agent 22 Dec)",
+  "last_run": "2026-12-27T08:41 Run A: p0110 v1 school_attendance myth_fact (review, 10 Jan 18:00; nexora_accounting skipped, exe not ready); no new decisions (in review: p1208 28 Dec, p1123 31 Dec, p1210 3 Jan, p0105 5 Jan, p1202 6 Jan, p0107 7 Jan, p0108 8 Jan, p0109 9 Jan, p0110 10 Jan; nearest ok needed before 28 Dec 12:00; last decision from agent 22 Dec); backlog all done",
   "pending": {}
 }

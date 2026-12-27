@@ -1,0 +1,30 @@
+{
+  "ref": "p0110",
+  "version": 1,
+  "status": "review",
+  "title": "School attendance: 3 ghalat fehmiyan, haqeeqat (myth_fact)",
+  "service": "school_attendance",
+  "style": "myth_fact",
+  "publish_at": "2027-01-10T18:00:00+05:00",
+  "publish_at_label": "Itwar 10 Jan, shaam 6 baje (ok Itwar dopahar 12 baje se pehle chahiye)",
+  "platforms": [
+    "Facebook",
+    "TikTok",
+    "YouTube"
+  ],
+  "caption": "اسکول حاضری کے بارے میں 3 عام غلط فہمیاں، اور ان کی حقیقت 👇\n❌ خودکار حاضری کا مطلب صرف انگوٹھا لگانا ہے\n✅ Nexora میں بائیو میٹرک کے ساتھ چہرے کی شناخت اور QR کوڈ اسکین سے بھی حاضری لگتی ہے\n❌ غیر حاضری کا والدین کو شام یا اگلے دن پتا چلتا ہے\n✅ غیر حاضری کا پیغام والدین کو واٹس ایپ یا SMS پر بھیجا جاتا ہے\n❌ جن والدین کے پاس واٹس ایپ نہیں، انہیں پیغام نہیں ملتا\n✅ واٹس ایپ نہیں تو پیغام SMS پر جاتا ہے\n\nڈیمو کے لیے ابھی واٹس ایپ کریں 👇\n💬 https://wa.me/923450383301\n🌐 https://nexoradsa.org\n📲 واٹس ایپ: 0345 0383301\n📧 info@nexoradsa.org\n\n#NexoraDigitalServices #SchoolAttendance #SchoolSoftware #Biometric #FaceRecognition #QRCode #Bhakkar #Kalurkot",
+  "youtube_title": "School Hazri: 3 Ghalat Fehmiyan aur Haqeeqat | Nexora",
+  "images": [
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p0110/v1/1.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p0110/v1/2.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p0110/v1/3.png"
+  ],
+  "video": "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p0110/v1/short.mp4",
+  "history": [
+    {
+      "at": "2026-12-27T08:50:00+05:00",
+      "event": "created v1; 27 Dec - 9 Jan 18:00 slots taken, so next free 18:00 slot (10 Jan). ok 10 Jan 12:00 se pehle chahiye."
+    }
+  ],
+  "metricool": null
+}
