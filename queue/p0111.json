@@ -1,0 +1,30 @@
+{
+  "ref": "p0111",
+  "version": 1,
+  "status": "review",
+  "title": "All services: aap ke karobar ko online kya chahiye? (question_hook)",
+  "service": "all_services",
+  "style": "question_hook",
+  "publish_at": "2027-01-11T18:00:00+05:00",
+  "publish_at_label": "Peer 11 Jan, shaam 6 baje (ok Peer dopahar 12 baje se pehle chahiye)",
+  "platforms": [
+    "Facebook",
+    "TikTok",
+    "YouTube"
+  ],
+  "caption": "آپ کے کاروبار کو آن لائن کس چیز کی ضرورت ہے؟ 🤔\nویب سائٹ، موبائل ایپ، AI ایجنٹ، اشتہارات یا اسکول کا سافٹ ویئر؟\nNexora میں یہ سب ایک جگہ: SEO، ویب سائٹ، سافٹ ویئر اور ایپس، واٹس ایپ AI ایجنٹس، سوشل میڈیا اور اشتہارات، فیس بک پیج آپٹیمائزیشن، یوٹیوب چینل SEO، اسکول سافٹ ویئر اور 7 دن کا ایجنٹک AI کورس۔\nپہلے مفت آڈٹ، پھر فیصلہ آپ کا۔\n\nمفت آڈٹ کے لیے ابھی فارم بھریں 👇\n🔗 https://nexoradsa.org/#contact\n🌐 https://nexoradsa.org\n📲 واٹس ایپ: 0345 0383301\n📧 info@nexoradsa.org\n\n#NexoraDigitalServices #DigitalServices #SEO #WebDevelopment #AIAgents #SocialMedia #Bhakkar #Kalurkot",
+  "youtube_title": "Karobar ko Online Kya Chahiye? Nexora ki Tamam Services | Muft Audit",
+  "images": [
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p0111/v1/1.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p0111/v1/2.png",
+    "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p0111/v1/3.png"
+  ],
+  "video": "https://raw.githubusercontent.com/RanaTahir-source/nexora-social-posts/main/posts/p0111/v1/short.mp4",
+  "history": [
+    {
+      "at": "2026-12-28T08:50:00+05:00",
+      "event": "created v1; 28 Dec - 10 Jan 18:00 slots taken, so next free 18:00 slot (11 Jan). Nexora Accounting left out of the list (accounting_exe_ready false). ok 11 Jan 12:00 se pehle chahiye."
+    }
+  ],
+  "metricool": null
+}

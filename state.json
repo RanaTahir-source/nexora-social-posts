@@ -1,11 +1,11 @@
 {
-  "next_rotation": 11,
+  "next_rotation": 0,
   "accounting_exe_ready": false,
   "recent_styles": [
-    "tip",
     "checklist",
     "faq",
-    "myth_fact"
+    "myth_fact",
+    "question_hook"
   ],
   "processed": {
     "p1122t-v1": "test (never schedule)",
@@ -79,8 +79,9 @@
     "2027-01-07T18:00": "p0107 (review)",
     "2027-01-08T18:00": "p0108 (review)",
     "2027-01-09T18:00": "p0109 (review)",
-    "2027-01-10T18:00": "p0110 (review)"
+    "2027-01-10T18:00": "p0110 (review)",
+    "2027-01-11T18:00": "p0111 (review)"
   },
-  "last_run": "2026-12-27T20:41 Run B: no new decisions (in review: p1208 28 Dec, p1123 31 Dec, p1210 3 Jan, p0105 5 Jan, p1202 6 Jan, p0107 7 Jan, p0108 8 Jan, p0109 9 Jan, p0110 10 Jan; nearest ok needed before 28 Dec 12:00; last decision from agent 22 Dec)",
+  "last_run": "2026-12-28T08:41 Run A: p0111 v1 all_services question_hook (review, 11 Jan 18:00); Run B: no new decisions (in review: p1208 28 Dec, p1123 31 Dec, p1210 3 Jan, p0105 5 Jan, p1202 6 Jan, p0107 7 Jan, p0108 8 Jan, p0109 9 Jan, p0110 10 Jan, p0111 11 Jan; p1208 needs ok before 28 Dec 12:00 else moves; last decision from agent 22 Dec); backlog: nothing left",
   "pending": {}
 }
