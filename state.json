@@ -82,6 +82,6 @@
     "2027-01-11T18:00": "p0111 (review)",
     "2027-01-12T18:00": "p1208 (review, moved from 28 Dec)"
   },
-  "last_run": "2026-12-30T11:41 Run B: no new decisions (last from agent 22 Dec, 8 days); nothing in review within 6h (earliest p1123 31 Dec 18:00, ok needed by 31 Dec 12:00). 10 posts waiting for Rana: p1123 31 Dec, p1210 3 Jan, p0105 5 Jan, p1202 6 Jan, p0107 7 Jan, p0108 8 Jan, p0109 9 Jan, p0110 10 Jan, p0111 11 Jan, p1208 12 Jan.",
+  "last_run": "2026-12-30T15:41 Run B: no new decisions (last from agent 22 Dec, 8 days); nothing in review within 6h (earliest p1123 31 Dec 18:00, ok needed by 31 Dec 12:00). 10 posts waiting for Rana: p1123 31 Dec, p1210 3 Jan, p0105 5 Jan, p1202 6 Jan, p0107 7 Jan, p0108 8 Jan, p0109 9 Jan, p0110 10 Jan, p0111 11 Jan, p1208 12 Jan.",
   "pending": {}
 }
