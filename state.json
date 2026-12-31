@@ -68,7 +68,6 @@
     "2026-12-27T18:00": "p1227 (scheduled)",
     "2026-12-29T18:00": "p1229 (scheduled)",
     "2026-12-30T18:00": "p1230 (scheduled)",
-    "2026-12-31T18:00": "p1123 (review, moved from 18 Dec)",
     "2027-01-01T18:00": "p0101 (scheduled)",
     "2027-01-02T18:00": "p0102 (scheduled)",
     "2027-01-03T18:00": "p1210 (review, moved from 20 Dec)",
@@ -80,8 +79,9 @@
     "2027-01-09T18:00": "p0109 (review)",
     "2027-01-10T18:00": "p0110 (review)",
     "2027-01-11T18:00": "p0111 (review)",
-    "2027-01-12T18:00": "p1208 (review, moved from 28 Dec)"
+    "2027-01-12T18:00": "p1208 (review, moved from 28 Dec)",
+    "2027-01-13T18:00": "p1123 (review, moved from 31 Dec)"
   },
-  "last_run": "2026-12-31T11:41 Run B: no new decisions (last from agent 22 Dec, 9 days); nothing in review under 6h yet (p1123 31 Dec 18:00, ok needed by 12:00; 15:41 run will move it to next free day if still no ok). 10 posts waiting for Rana: p1123 31 Dec, p1210 3 Jan, p0105 5 Jan, p1202 6 Jan, p0107 7 Jan, p0108 8 Jan, p0109 9 Jan, p0110 10 Jan, p0111 11 Jan, p1208 12 Jan.",
+  "last_run": "2026-12-31T15:41 Run B",
   "pending": {}
 }
